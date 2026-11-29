@@ -998,6 +998,11 @@
    "hash": "11cae6c414ca",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "billetto-2020350": {
+   "hash": "a505e6ff8116",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

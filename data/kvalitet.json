@@ -1,24 +1,25 @@
 {
-  "matt": "2026-11-28T13:00:25.003Z",
-  "idag": "2026-11-28",
+  "matt": "2026-11-29T13:24:38.141Z",
+  "idag": "2026-11-29",
   "totalt": {
-    "antal": 988,
-    "utanKlockslag": 0.034,
-    "ovrigt": 0.032,
-    "familjUtanAlder": 0.141,
-    "utanOmrade": 0.027,
-    "sammanslagna": 337,
-    "pagar14": 17,
+    "antal": 959,
+    "utanKlockslag": 0.031,
+    "ovrigt": 0.03,
+    "familjUtanAlder": 0.136,
+    "utanOmrade": 0.025,
+    "sammanslagna": 333,
+    "pagar14": 18,
     "borttagnaKurser": 23,
-    "aiEvenemang": 53,
+    "aiEvenemang": 47,
     "misstanktaDubbletter": 0,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 4,
       "speltid-mot-tillfallen": 5,
-      "festival": 17,
-      "lika": 160,
-      "innehaller": 37,
+      "festival": 16,
+      "lika": 159,
+      "innehaller": 36,
       "likhet": 2,
       "sport": 44
     }
@@ -26,7 +27,7 @@
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 92,
+      "antal": 91,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -34,46 +35,46 @@
       "sammanslagna": 44,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 108,
+      "antal": 105,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 64,
+      "sammanslagna": 63,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 131,
+      "antal": 128,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.008,
-      "sammanslagna": 36,
+      "sammanslagna": 35,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 345,
-      "utanKlockslag": 0.03,
+      "antal": 338,
+      "utanKlockslag": 0.028,
       "ovrigt": 0.003,
-      "familjUtanAlder": 0.055,
+      "familjUtanAlder": 0.056,
       "utanOmrade": 0.003,
-      "sammanslagna": 42,
+      "sammanslagna": 40,
       "pagar14": 3,
       "borttagnaKurser": 22,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -86,20 +87,20 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 69,
+      "antal": 67,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 60,
+      "sammanslagna": 59,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -112,7 +113,7 @@
       "sammanslagna": 117,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "e": {
@@ -122,15 +123,15 @@
       "ovrigt": 0.063,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 2,
+      "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 23,
+      "antal": 22,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -138,25 +139,25 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 1,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 19,
-      "utanKlockslag": 0.824,
+      "antal": 18,
+      "utanKlockslag": 0.813,
       "ovrigt": 0,
-      "familjUtanAlder": 0.6,
+      "familjUtanAlder": 0.5,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 2,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 44,
+      "antal": 43,
       "utanKlockslag": 0,
       "ovrigt": 0.023,
       "familjUtanAlder": 0,
@@ -164,7 +165,7 @@
       "sammanslagna": 36,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -174,36 +175,36 @@
       "ovrigt": 0.2,
       "familjUtanAlder": 0,
       "utanOmrade": 0.2,
-      "sammanslagna": 1,
+      "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 183,
-      "utanKlockslag": 0.056,
-      "ovrigt": 0.12,
-      "familjUtanAlder": 0.88,
-      "utanOmrade": 0.06,
-      "sammanslagna": 169,
-      "pagar14": 13,
+      "antal": 176,
+      "utanKlockslag": 0.051,
+      "ovrigt": 0.108,
+      "familjUtanAlder": 0.909,
+      "utanOmrade": 0.051,
+      "sammanslagna": 166,
+      "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 182,
+      "antal": 176,
       "utanKlockslag": 0,
-      "ovrigt": 0.044,
-      "familjUtanAlder": 0.9,
-      "utanOmrade": 0.055,
-      "sammanslagna": 183,
+      "ovrigt": 0.045,
+      "familjUtanAlder": 0.947,
+      "utanOmrade": 0.051,
+      "sammanslagna": 181,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     }
   },
@@ -322,7 +323,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 25
+      "tillfallen": 24
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -374,21 +375,6 @@
       ],
       "titlar": [
         "Jul på Slottet med Allmänna Sången",
-        "Jul på slottet med Allmänna Sången - Lör kl. 17"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-11-28",
-      "plats": "slott",
-      "kallor": [
-        "d",
-        "t",
-        "t"
-      ],
-      "titlar": [
-        "Jul på Slottet med Allmänna Sången",
-        "Jul på slottet med Allmänna Sången - Lör kl. 17",
         "Jul på slottet med Allmänna Sången - Sön kl. 14"
       ]
     },
@@ -399,12 +385,10 @@
       "kallor": [
         "d",
         "t",
-        "t",
         "t"
       ],
       "titlar": [
         "Jul på Slottet med Allmänna Sången",
-        "Jul på slottet med Allmänna Sången - Lör kl. 17",
         "Jul på slottet med Allmänna Sången - Sön kl. 14",
         "Jul på slottet med Allmänna Sången - Sön kl. 17"
       ]
@@ -628,19 +612,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-11-28",
-      "plats": "storvretabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Prova VR"
       ],
       "poang": 1
     },
@@ -1534,17 +1505,17 @@
     },
     {
       "regel": "innehaller",
-      "dag": "2026-11-28",
-      "plats": "solglimtsparken",
+      "dag": "2026-12-06",
+      "plats": "missionskyrkan",
       "kallor": [
-        "u",
-        "d"
+        "e",
+        "o"
       ],
       "titlar": [
-        "Julmarknad med ponnyridning och drop-in-vigsel",
-        "Julmarknad med drop-in-vigsel"
+        "Konsert: Bröderna Rongedal Christmas Time Is Near",
+        "Christmas Time Is Near"
       ],
-      "poang": 0.8
+      "poang": 0.67
     },
     {
       "regel": "innehaller",
@@ -2164,20 +2135,6 @@
         "BRUNOZ"
       ],
       "poang": 0.33
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-11-28",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "PEPPERBYRDS",
-        "PEPPERBYRDS på Katalins Bakficka"
-      ],
-      "poang": 0.5
     },
     {
       "regel": "innehaller",
@@ -3924,8 +3881,8 @@
     {
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
-      "ok": true,
-      "varde": 5,
+      "ok": false,
+      "varde": 1,
       "krav": "minst 5"
     },
     {
@@ -3939,14 +3896,14 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "12 av 12",
+      "varde": "4 av 4",
       "krav": "alla"
     },
     {
       "person": "Lisa",
       "namn": "Konst & museum, raden \"Pågår\": andel utställningar",
       "ok": true,
-      "varde": "100 % (13 av 13)",
+      "varde": "100 % (14 av 14)",
       "krav": "minst 80 %"
     },
     {
@@ -3960,7 +3917,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 26,
+      "varde": 24,
       "krav": "minst 10"
     },
     {
@@ -3974,14 +3931,14 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 31,
+      "varde": 32,
       "krav": "minst 5"
     },
     {
       "person": "Sportfan",
       "namn": "Lag mitt i säsongen har en hemmamatch inom 30 dagar",
       "ok": false,
-      "varde": "IK Sirius, IK Uppsala, Storvreta IBK",
+      "varde": "IK Sirius, IK Uppsala, Storvreta IBK, Uppsala VBS dam",
       "krav": "alla"
     },
     {
@@ -3995,21 +3952,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "3.2 %",
+      "varde": "3 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.7 %",
+      "varde": "2.5 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3.4 %",
+      "varde": "3.1 %",
       "krav": "under 5 %"
     }
   ]
