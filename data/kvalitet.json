@@ -1,25 +1,25 @@
 {
-  "matt": "2026-11-29T13:24:38.141Z",
-  "idag": "2026-11-29",
+  "matt": "2026-11-30T15:27:07.089Z",
+  "idag": "2026-11-30",
   "totalt": {
-    "antal": 959,
+    "antal": 939,
     "utanKlockslag": 0.031,
-    "ovrigt": 0.03,
-    "familjUtanAlder": 0.136,
-    "utanOmrade": 0.025,
-    "sammanslagna": 333,
+    "ovrigt": 0.028,
+    "familjUtanAlder": 0.138,
+    "utanOmrade": 0.023,
+    "sammanslagna": 336,
     "pagar14": 18,
     "borttagnaKurser": 23,
-    "aiEvenemang": 47,
+    "aiEvenemang": 46,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 4,
       "speltid-mot-tillfallen": 5,
-      "festival": 16,
-      "lika": 159,
-      "innehaller": 36,
+      "festival": 19,
+      "lika": 161,
+      "innehaller": 35,
       "likhet": 2,
       "sport": 44
     }
@@ -27,15 +27,15 @@
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 91,
+      "antal": 89,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.033,
+      "utanOmrade": 0.034,
       "sammanslagna": 44,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -48,33 +48,33 @@
       "sammanslagna": 63,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 128,
+      "antal": 124,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.008,
-      "sammanslagna": 35,
+      "sammanslagna": 32,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 338,
-      "utanKlockslag": 0.028,
+      "antal": 330,
+      "utanKlockslag": 0.025,
       "ovrigt": 0.003,
-      "familjUtanAlder": 0.056,
+      "familjUtanAlder": 0.058,
       "utanOmrade": 0.003,
-      "sammanslagna": 40,
+      "sammanslagna": 36,
       "pagar14": 3,
       "borttagnaKurser": 22,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -87,12 +87,12 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 67,
+      "antal": 66,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -100,33 +100,33 @@
       "sammanslagna": 59,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 71,
+      "antal": 69,
       "utanKlockslag": 0,
-      "ovrigt": 0.056,
+      "ovrigt": 0.058,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 117,
+      "sammanslagna": 126,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 32,
+      "antal": 31,
       "utanKlockslag": 0,
-      "ovrigt": 0.063,
+      "ovrigt": 0.065,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -139,7 +139,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 1,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -152,59 +152,59 @@
       "sammanslagna": 3,
       "pagar14": 2,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 43,
+      "antal": 42,
       "utanKlockslag": 0,
-      "ovrigt": 0.023,
+      "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 36,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "o": {
       "namn": "Billetto",
-      "antal": 5,
+      "antal": 4,
       "utanKlockslag": 0,
-      "ovrigt": 0.2,
+      "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.2,
+      "utanOmrade": 0.25,
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 176,
-      "utanKlockslag": 0.051,
-      "ovrigt": 0.108,
-      "familjUtanAlder": 0.909,
-      "utanOmrade": 0.051,
-      "sammanslagna": 166,
+      "antal": 179,
+      "utanKlockslag": 0.049,
+      "ovrigt": 0.101,
+      "familjUtanAlder": 0.955,
+      "utanOmrade": 0.045,
+      "sammanslagna": 183,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 176,
+      "antal": 173,
       "utanKlockslag": 0,
-      "ovrigt": 0.045,
-      "familjUtanAlder": 0.947,
-      "utanOmrade": 0.051,
-      "sammanslagna": 181,
+      "ovrigt": 0.046,
+      "familjUtanAlder": 0.944,
+      "utanOmrade": 0.046,
+      "sammanslagna": 188,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     }
   },
@@ -244,7 +244,6 @@
       "plats": "gottsundabib",
       "kallor": [
         "u",
-        "b",
         "b",
         "b",
         "b"
@@ -351,47 +350,6 @@
         "Greczula"
       ],
       "tillfallen": 1
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-11-28",
-      "plats": "gamlauppsalamuseum",
-      "kallor": [
-        "u",
-        "d"
-      ],
-      "titlar": [
-        "Historisk julmarknad i Gamla Uppsala",
-        "Historisk julmarknad i Gamla Uppsala 2026"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-11-28",
-      "plats": "slott",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Jul på Slottet med Allmänna Sången",
-        "Jul på slottet med Allmänna Sången - Sön kl. 14"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-11-28",
-      "plats": "slott",
-      "kallor": [
-        "d",
-        "t",
-        "t"
-      ],
-      "titlar": [
-        "Jul på Slottet med Allmänna Sången",
-        "Jul på slottet med Allmänna Sången - Sön kl. 14",
-        "Jul på slottet med Allmänna Sången - Sön kl. 17"
-      ]
     },
     {
       "regel": "festival",
@@ -540,6 +498,99 @@
     },
     {
       "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "t",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Laleh – Jag såg hur vi var stjärnor",
+        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+      ]
+    },
+    {
+      "regel": "festival",
       "dag": "2027-03-19",
       "plats": "ukk",
       "kallor": [
@@ -591,19 +642,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-11-30",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Läs tillsammans!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-18",
       "plats": "gottsundabib",
       "kallor": [
@@ -612,20 +650,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-11-29",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund på grekiska – Παραμύθια στα ελληνικά",
-        "Sagostund på grekiska / Παραμύθια στα ελληνικά"
       ],
       "poang": 1
     },
@@ -1518,20 +1542,6 @@
       "poang": 0.67
     },
     {
-      "regel": "innehaller",
-      "dag": "2026-11-29",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Nötknäpparen med International Festival Ballet – och orkester på scen",
-        "Nötknäpparen med International Festival Ballet"
-      ],
-      "poang": 0.67
-    },
-    {
       "regel": "lika",
       "dag": "2026-11-30",
       "plats": "ukk",
@@ -1789,6 +1799,20 @@
       "poang": 1
     },
     {
+      "regel": "lika",
+      "dag": "2026-12-20",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Banna Sona Band Christmas Edition",
+        "Banna Sona Band – Christmas Edition"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "sport",
       "dag": "2026-12-26",
       "plats": "studenternas",
@@ -1917,6 +1941,19 @@
       "poang": 0.5
     },
     {
+      "regel": "lika",
+      "dag": "2027-01-29",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Lunchkonsert – Judy Garland av och med Karin Grönberg"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-01-29",
       "plats": "ukk",
@@ -2012,6 +2049,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-12",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Tommy Körberg – Unplugged"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-13",
       "plats": "ukk",
       "kallor": [
@@ -2049,6 +2099,20 @@
       "titlar": [
         "Nannes jubileumsshow – Här är jag!",
         "Nannes jubileumsshow Här är jag!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Klas Kalas – Klas Hallberg best of 30 år på scen",
+        "Klas Kalas – Klas Hallberg, best of 30 år på scen"
       ],
       "poang": 1
     },
@@ -2108,6 +2172,60 @@
       "poang": 1
     },
     {
+      "regel": "lika",
+      "dag": "2027-03-01",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Svansjön med Etoile Ballet"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-03-05",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Merit Hemmingson – Jazzhörnan",
+        "Jazzhörnan – Merit Hemmingson"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-03-12",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Marika och Klimakteriet"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-03-13",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Petrina Solange – ”Tvära kast\"",
+        "Petrina Solange – Tvära kast"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-03-18",
       "plats": "ukk",
@@ -2135,21 +2253,6 @@
         "BRUNOZ"
       ],
       "poang": 0.33
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-11-29",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Nötknäpparen med International Festival Ballet – och orkester på scen",
-        "Nötknäpparen med International Festival Ballet"
-      ],
-      "poang": 0.67
     },
     {
       "regel": "lika",
@@ -2831,10 +2934,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Banna Sona Band Christmas Edition"
+        "Banna Sona Band Christmas Edition",
+        "Banna Sona Band – Christmas Edition"
       ],
       "poang": 1
     },
@@ -3051,6 +3156,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3272,6 +3378,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3462,10 +3569,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Klas Kalas – Klas Hallberg best of 30 år på scen"
+        "Klas Kalas – Klas Hallberg best of 30 år på scen",
+        "Klas Kalas – Klas Hallberg, best of 30 år på scen"
       ],
       "poang": 1
     },
@@ -3574,6 +3683,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3624,19 +3734,6 @@
     {
       "regel": "lika",
       "dag": "2027-03-05",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-03-05",
       "plats": "katalin",
       "kallor": [
         "l",
@@ -3666,36 +3763,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Merit Hemmingson – Jazzhörnan"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-03-06",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-03-06",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Laleh vårturné 2027 – Jag såg hur vi var stjärnor"
+        "Merit Hemmingson – Jazzhörnan",
+        "Jazzhörnan – Merit Hemmingson"
       ],
       "poang": 1
     },
@@ -3705,6 +3778,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3744,10 +3818,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
         "Petrina Solange – ”Tvära kast\"",
+        "Petrina Solange – Tvära kast",
         "Petrina Solange – \"Tvära kast\""
       ],
       "poang": 1
@@ -3881,8 +3957,8 @@
     {
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
-      "ok": false,
-      "varde": 1,
+      "ok": true,
+      "varde": 8,
       "krav": "minst 5"
     },
     {
@@ -3896,7 +3972,7 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "4 av 4",
+      "varde": "8 av 8",
       "krav": "alla"
     },
     {
@@ -3917,28 +3993,28 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 24,
+      "varde": 22,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": true,
-      "varde": 13,
+      "varde": 12,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 32,
+      "varde": 31,
       "krav": "minst 5"
     },
     {
       "person": "Sportfan",
       "namn": "Lag mitt i säsongen har en hemmamatch inom 30 dagar",
       "ok": false,
-      "varde": "IK Sirius, IK Uppsala, Storvreta IBK, Uppsala VBS dam",
+      "varde": "IK Sirius, IK Uppsala, Storvreta IBK, Uppsala BoIS dam, Uppsala VBS dam",
       "krav": "alla"
     },
     {
@@ -3952,14 +4028,14 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "3 %",
+      "varde": "2.8 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.5 %",
+      "varde": "2.3 %",
       "krav": "under 2 %"
     },
     {

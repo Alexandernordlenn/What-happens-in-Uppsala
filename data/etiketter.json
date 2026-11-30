@@ -1003,6 +1003,29 @@
    "hash": "a505e6ff8116",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "tickster-bkfmr410glvn3pa": {
+   "hash": "7741ac99704a",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "tickster-8ydpvha8pvenkx1": {
+   "hash": "fc61e07a7d47",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "tickster-mg0kvyz4brlge84": {
+   "hash": "40f31374f7ea",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "ukk-48646": {
+   "hash": "132e3ed3e65e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1
