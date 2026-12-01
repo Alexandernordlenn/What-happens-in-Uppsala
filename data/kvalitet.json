@@ -1,24 +1,24 @@
 {
-  "matt": "2026-11-30T15:27:07.089Z",
-  "idag": "2026-11-30",
+  "matt": "2026-12-01T22:39:57.653Z",
+  "idag": "2026-12-01",
   "totalt": {
-    "antal": 939,
-    "utanKlockslag": 0.031,
-    "ovrigt": 0.028,
-    "familjUtanAlder": 0.138,
-    "utanOmrade": 0.023,
-    "sammanslagna": 336,
-    "pagar14": 18,
-    "borttagnaKurser": 23,
-    "aiEvenemang": 46,
+    "antal": 918,
+    "utanKlockslag": 0.03,
+    "ovrigt": 0.027,
+    "familjUtanAlder": 0.146,
+    "utanOmrade": 0.024,
+    "sammanslagna": 367,
+    "pagar14": 17,
+    "borttagnaKurser": 24,
+    "aiEvenemang": 45,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 4,
-      "speltid-mot-tillfallen": 5,
-      "festival": 19,
-      "lika": 161,
+      "speltid-mot-tillfallen": 8,
+      "festival": 25,
+      "lika": 164,
       "innehaller": 35,
       "likhet": 2,
       "sport": 44
@@ -35,46 +35,46 @@
       "sammanslagna": 44,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 105,
+      "antal": 107,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 63,
+      "sammanslagna": 85,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 124,
+      "antal": 112,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.008,
-      "sammanslagna": 32,
+      "utanOmrade": 0.009,
+      "sammanslagna": 30,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 330,
-      "utanKlockslag": 0.025,
+      "antal": 315,
+      "utanKlockslag": 0.023,
       "ovrigt": 0.003,
-      "familjUtanAlder": 0.058,
+      "familjUtanAlder": 0.05,
       "utanOmrade": 0.003,
-      "sammanslagna": 36,
+      "sammanslagna": 34,
       "pagar14": 3,
-      "borttagnaKurser": 22,
-      "aiEvenemang": 46,
+      "borttagnaKurser": 23,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -87,46 +87,46 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 66,
+      "antal": 65,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 59,
+      "sammanslagna": 64,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 69,
+      "antal": 70,
       "utanKlockslag": 0,
-      "ovrigt": 0.058,
+      "ovrigt": 0.043,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 126,
+      "sammanslagna": 132,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 31,
+      "antal": 29,
       "utanKlockslag": 0,
-      "ovrigt": 0.065,
+      "ovrigt": 0.069,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -139,7 +139,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 1,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -147,12 +147,12 @@
       "antal": 18,
       "utanKlockslag": 0.813,
       "ovrigt": 0,
-      "familjUtanAlder": 0.5,
+      "familjUtanAlder": 0.6,
       "utanOmrade": 0,
       "sammanslagna": 3,
-      "pagar14": 2,
+      "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -165,7 +165,7 @@
       "sammanslagna": 36,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -178,33 +178,33 @@
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 179,
-      "utanKlockslag": 0.049,
-      "ovrigt": 0.101,
-      "familjUtanAlder": 0.955,
-      "utanOmrade": 0.045,
-      "sammanslagna": 183,
+      "antal": 214,
+      "utanKlockslag": 0.04,
+      "ovrigt": 0.079,
+      "familjUtanAlder": 0.96,
+      "utanOmrade": 0.037,
+      "sammanslagna": 225,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 173,
+      "antal": 172,
       "utanKlockslag": 0,
-      "ovrigt": 0.046,
-      "familjUtanAlder": 0.944,
-      "utanOmrade": 0.046,
-      "sammanslagna": 188,
+      "ovrigt": 0.041,
+      "familjUtanAlder": 0.947,
+      "utanOmrade": 0.047,
+      "sammanslagna": 197,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 46,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     }
   },
@@ -240,7 +240,7 @@
     },
     {
       "regel": "serie-uttryckliga-datum",
-      "dag": "2026-11-30",
+      "dag": "2026-12-07",
       "plats": "gottsundabib",
       "kallor": [
         "u",
@@ -284,6 +284,19 @@
         "Torsdagskul - Avslutning: Nobelfest!"
       ],
       "serie": "kubik-torsdagskul-paa-biotopia"
+    },
+    {
+      "regel": "speltid-mot-tillfallen",
+      "dag": "2026-09-03",
+      "plats": "stadsteatern",
+      "kallor": [
+        "d",
+        "s"
+      ],
+      "titlar": [
+        "Bara två stjärnor"
+      ],
+      "tillfallen": 1
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -340,6 +353,32 @@
     },
     {
       "regel": "speltid-mot-tillfallen",
+      "dag": "2027-02-13",
+      "plats": "stadsteatern",
+      "kallor": [
+        "d",
+        "s"
+      ],
+      "titlar": [
+        "Petra von Kants bittra tårar"
+      ],
+      "tillfallen": 17
+    },
+    {
+      "regel": "speltid-mot-tillfallen",
+      "dag": "2027-03-20",
+      "plats": "stadsteatern",
+      "kallor": [
+        "d",
+        "s"
+      ],
+      "titlar": [
+        "Little Big Things"
+      ],
+      "tillfallen": 4
+    },
+    {
+      "regel": "speltid-mot-tillfallen",
       "dag": "2027-02-06",
       "plats": "katalin",
       "kallor": [
@@ -349,7 +388,7 @@
       "titlar": [
         "Greczula"
       ],
-      "tillfallen": 1
+      "tillfallen": 2
     },
     {
       "regel": "festival",
@@ -498,6 +537,60 @@
     },
     {
       "regel": "festival",
+      "dag": "2027-02-12",
+      "plats": "katalin",
+      "kallor": [
+        "d",
+        "l"
+      ],
+      "titlar": [
+        "Simon Superti"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-02-12",
+      "plats": "katalin",
+      "kallor": [
+        "d",
+        "l",
+        "l"
+      ],
+      "titlar": [
+        "Simon Superti"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-02-12",
+      "plats": "katalin",
+      "kallor": [
+        "d",
+        "l",
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Simon Superti"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-02-12",
+      "plats": "katalin",
+      "kallor": [
+        "d",
+        "l",
+        "l",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Simon Superti"
+      ]
+    },
+    {
+      "regel": "festival",
       "dag": "2027-03-05",
       "plats": "ukk",
       "kallor": [
@@ -614,6 +707,31 @@
       "titlar": [
         "Uppsala Vin & Deli 2027",
         "Uppsala Vin & Deli 2027 – Uppsalas stora vinfest är tillbaka!"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-25",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c"
+      ],
+      "titlar": [
+        "Jesus Christ Superstar – In Concert"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-25",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Jesus Christ Superstar – In Concert"
       ]
     },
     {
@@ -650,34 +768,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-01",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund på svenska för barn 1–3 år",
-        "Sagostund för barn 1-3 år"
-      ],
-      "poang": 0.83
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-01",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Barnrytmik 3–5-åringar",
-        "Barnrytmik 3-5 åringar"
       ],
       "poang": 1
     },
@@ -1542,33 +1632,6 @@
       "poang": 0.67
     },
     {
-      "regel": "lika",
-      "dag": "2026-11-30",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Christmas in Ireland"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-01",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – TB Västerås",
-        "Bandy: IK Sirius – Tillberga"
-      ],
-      "poang": 1
-    },
-    {
       "regel": "innehaller",
       "dag": "2026-12-02",
       "plats": "ukk",
@@ -1781,6 +1844,19 @@
       ],
       "titlar": [
         "Arvingarna – Klart det ska bli jul, igen!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2026-12-17",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Julkonsert med Arméns musikkår"
       ],
       "poang": 1
     },
@@ -2036,6 +2112,36 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-06",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "The Very Best of Thin Lizzy Phil Lynott and Gary Moore",
+        "The Very Best of Thin Lizzy, Phil Lynott and Gary Moore"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-02-06",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "d",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Greczula",
+        "Greczula – LOVE = TOUR"
+      ],
+      "poang": 0.33
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-11",
       "plats": "ukk",
       "kallor": [
@@ -2044,6 +2150,20 @@
       ],
       "titlar": [
         "Molly Hammar – Livsvittne"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "sport",
+      "dag": "2027-02-12",
+      "plats": "studenternas",
+      "kallor": [
+        "i",
+        "d"
+      ],
+      "titlar": [
+        "IK Sirius – Sandvikens AIK",
+        "Bandy: IK Sirius – Sandviken"
       ],
       "poang": 1
     },
@@ -2090,6 +2210,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-19",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "d"
+      ],
+      "titlar": [
+        "Svart Ridå"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-20",
       "plats": "ukk",
       "kallor": [
@@ -2099,6 +2232,33 @@
       "titlar": [
         "Nannes jubileumsshow – Här är jag!",
         "Nannes jubileumsshow Här är jag!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-20",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Tourbjörn – Med Torbjörn Averås Skorup",
+        "Tourbjörn – med Torbjörn Averås Skorup"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-21",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Bamse och Sjörövarskatten"
       ],
       "poang": 1
     },
@@ -2200,6 +2360,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-03-05",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "d"
+      ],
+      "titlar": [
+        "Lisa Ekdahl"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-03-12",
       "plats": "ukk",
       "kallor": [
@@ -2241,6 +2414,19 @@
       "poang": 0.5
     },
     {
+      "regel": "lika",
+      "dag": "2027-03-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "The Rock Orchestra by Candlelight"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-03-28",
       "plats": "ukk",
@@ -2253,20 +2439,6 @@
         "BRUNOZ"
       ],
       "poang": 0.33
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-11-30",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Christmas in Ireland"
-      ],
-      "poang": 1
     },
     {
       "regel": "lika",
@@ -2813,6 +2985,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3309,10 +3482,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
         "The Very Best of Thin Lizzy Phil Lynott and Gary Moore",
+        "The Very Best of Thin Lizzy, Phil Lynott and Gary Moore",
         "The Very Best of Thin Lizzy"
       ],
       "poang": 0.44
@@ -3388,19 +3563,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2027-02-12",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Simon Superti"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2027-02-13",
       "plats": "ukk",
       "kallor": [
@@ -3410,19 +3572,6 @@
       ],
       "titlar": [
         "Kim Wilde – The Singles Tour 2027"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-02-13",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Simon Superti"
       ],
       "poang": 1
     },
@@ -3488,6 +3637,7 @@
       "plats": "katalin",
       "kallor": [
         "l",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3501,10 +3651,12 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Tourbjörn – Med Torbjörn Averås Skorup"
+        "Tourbjörn – Med Torbjörn Averås Skorup",
+        "Tourbjörn – med Torbjörn Averås Skorup"
       ],
       "poang": 1
     },
@@ -3556,6 +3708,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3694,6 +3847,19 @@
     {
       "regel": "lika",
       "dag": "2027-03-02",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Den lille prinsen på is"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-03-02",
       "plats": "katalin",
       "kallor": [
         "l",
@@ -3737,6 +3903,7 @@
       "plats": "katalin",
       "kallor": [
         "l",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3891,6 +4058,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3972,14 +4140,14 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "8 av 8",
+      "varde": "9 av 9",
       "krav": "alla"
     },
     {
       "person": "Lisa",
       "namn": "Konst & museum, raden \"Pågår\": andel utställningar",
       "ok": true,
-      "varde": "100 % (14 av 14)",
+      "varde": "100 % (13 av 13)",
       "krav": "minst 80 %"
     },
     {
@@ -3993,28 +4161,28 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 22,
+      "varde": 23,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": true,
-      "varde": 12,
+      "varde": 10,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 31,
+      "varde": 29,
       "krav": "minst 5"
     },
     {
       "person": "Sportfan",
       "namn": "Lag mitt i säsongen har en hemmamatch inom 30 dagar",
       "ok": false,
-      "varde": "IK Sirius, IK Uppsala, Storvreta IBK, Uppsala BoIS dam, Uppsala VBS dam",
+      "varde": "Storvreta IBK, Uppsala BoIS dam, Uppsala VBS dam",
       "krav": "alla"
     },
     {
@@ -4028,21 +4196,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "2.8 %",
+      "varde": "2.7 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.3 %",
+      "varde": "2.4 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3.1 %",
+      "varde": "3 %",
       "krav": "under 5 %"
     }
   ]

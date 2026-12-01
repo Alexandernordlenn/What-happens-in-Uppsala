@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-30T15:26:11.277Z",
+  "uppdaterad": "2026-12-01T22:38:45.245Z",
   "antalMatcherIUppsala": 89,
   "lag": [
     {
@@ -10,7 +10,7 @@
       "liga": "Allsvenskan",
       "antal": 0,
       "hemmamatcher30": 0,
-      "iSasong": true
+      "iSasong": false
     },
     {
       "lag": "IK Uppsala",
@@ -20,7 +20,7 @@
       "liga": "OBOS Damallsvenskan",
       "antal": 0,
       "hemmamatcher30": 0,
-      "iSasong": true
+      "iSasong": false
     },
     {
       "lag": "Gamla Upsala SK",
@@ -69,7 +69,7 @@
       "niva": 1,
       "liga": "Elitserien herr",
       "antal": 8,
-      "hemmamatcher30": 3,
+      "hemmamatcher30": 2,
       "iSasong": true
     },
     {
