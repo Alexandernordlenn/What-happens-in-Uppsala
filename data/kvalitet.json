@@ -1,24 +1,24 @@
 {
-  "matt": "2026-12-01T22:39:57.653Z",
-  "idag": "2026-12-01",
+  "matt": "2026-12-03T03:53:26.276Z",
+  "idag": "2026-12-03",
   "totalt": {
-    "antal": 918,
-    "utanKlockslag": 0.03,
+    "antal": 920,
+    "utanKlockslag": 0.027,
     "ovrigt": 0.027,
     "familjUtanAlder": 0.146,
     "utanOmrade": 0.024,
     "sammanslagna": 367,
-    "pagar14": 17,
-    "borttagnaKurser": 24,
-    "aiEvenemang": 45,
+    "pagar14": 18,
+    "borttagnaKurser": 25,
+    "aiEvenemang": 49,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 4,
       "speltid-mot-tillfallen": 8,
-      "festival": 25,
-      "lika": 164,
+      "festival": 27,
+      "lika": 163,
       "innehaller": 35,
       "likhet": 2,
       "sport": 44
@@ -27,7 +27,7 @@
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 89,
+      "antal": 88,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -35,7 +35,7 @@
       "sammanslagna": 44,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -48,33 +48,33 @@
       "sammanslagna": 85,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 112,
+      "antal": 107,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.009,
-      "sammanslagna": 30,
+      "sammanslagna": 28,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 315,
-      "utanKlockslag": 0.023,
+      "antal": 296,
+      "utanKlockslag": 0.025,
       "ovrigt": 0.003,
-      "familjUtanAlder": 0.05,
+      "familjUtanAlder": 0.042,
       "utanOmrade": 0.003,
-      "sammanslagna": 34,
-      "pagar14": 3,
-      "borttagnaKurser": 23,
-      "aiEvenemang": 45,
+      "sammanslagna": 32,
+      "pagar14": 4,
+      "borttagnaKurser": 22,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -87,46 +87,46 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 65,
+      "antal": 61,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 64,
+      "sammanslagna": 61,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 70,
+      "antal": 71,
       "utanKlockslag": 0,
-      "ovrigt": 0.043,
+      "ovrigt": 0.042,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 132,
+      "sammanslagna": 137,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 29,
+      "antal": 27,
       "utanKlockslag": 0,
-      "ovrigt": 0.069,
+      "ovrigt": 0.074,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -138,21 +138,21 @@
       "utanOmrade": 0,
       "sammanslagna": 0,
       "pagar14": 0,
-      "borttagnaKurser": 1,
-      "aiEvenemang": 45,
+      "borttagnaKurser": 3,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 18,
-      "utanKlockslag": 0.813,
+      "antal": 16,
+      "utanKlockslag": 0.786,
       "ovrigt": 0,
-      "familjUtanAlder": 0.6,
+      "familjUtanAlder": 0.5,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -165,7 +165,7 @@
       "sammanslagna": 36,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -178,33 +178,33 @@
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 214,
-      "utanKlockslag": 0.04,
-      "ovrigt": 0.079,
+      "antal": 212,
+      "utanKlockslag": 0.034,
+      "ovrigt": 0.08,
       "familjUtanAlder": 0.96,
-      "utanOmrade": 0.037,
-      "sammanslagna": 225,
+      "utanOmrade": 0.038,
+      "sammanslagna": 227,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 172,
+      "antal": 207,
       "utanKlockslag": 0,
-      "ovrigt": 0.041,
-      "familjUtanAlder": 0.947,
-      "utanOmrade": 0.047,
-      "sammanslagna": 197,
+      "ovrigt": 0.034,
+      "familjUtanAlder": 0.719,
+      "utanOmrade": 0.039,
+      "sammanslagna": 201,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     }
   },
@@ -225,11 +225,10 @@
     },
     {
       "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-02",
+      "dag": "2026-12-09",
       "plats": "stadsbib",
       "kallor": [
         "u",
-        "b",
         "b",
         "b"
       ],
@@ -255,7 +254,7 @@
     },
     {
       "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-01",
+      "dag": "2026-12-08",
       "plats": "stadsbib",
       "kallor": [
         "u",
@@ -335,7 +334,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 24
+      "tillfallen": 23
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -375,7 +374,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 4
+      "tillfallen": 5
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -736,6 +735,35 @@
     },
     {
       "regel": "festival",
+      "dag": "2027-03-25",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Jesus Christ Superstar – In Concert"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-03-25",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Jesus Christ Superstar – In Concert"
+      ]
+    },
+    {
+      "regel": "festival",
       "dag": "2027-01-09",
       "plats": "katalin",
       "kallor": [
@@ -768,20 +796,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-02",
-      "plats": "granbyallaktivitetshus",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund",
-        "Sagostund på Gränby allaktivitetshus"
       ],
       "poang": 1
     },
@@ -1633,20 +1647,6 @@
     },
     {
       "regel": "innehaller",
-      "dag": "2026-12-02",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Inställt: Toussaint Chiza",
-        "Toussaint Chiza"
-      ],
-      "poang": 0.67
-    },
-    {
-      "regel": "innehaller",
       "dag": "2026-12-03",
       "plats": "ukk",
       "kallor": [
@@ -2442,72 +2442,17 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-01",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "DANIEL LANTZ QUARTET ft. SARA ENGLUND"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-01",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Louise Hoffsten – En Blå Jul",
-        "Louise Hoffsten - En Blå Jul"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-02",
+      "dag": "2027-04-02",
       "plats": "ukk",
       "kallor": [
         "c",
-        "d",
-        "t"
+        "d"
       ],
       "titlar": [
-        "Inställt: Toussaint Chiza",
-        "Toussaint Chiza"
+        "Marcus Berggren – Hittar hem",
+        "Marcus Berggren hittar hem"
       ],
       "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-02",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Amanda Ginsburg- Det är jul nu igen",
-        "Amanda Ginsburg - Det är jul nu igen"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-02",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Livets Orkester i Bakfickan"
-      ],
-      "poang": 0.67
     },
     {
       "regel": "lika",
@@ -3066,12 +3011,38 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "t"
+      ],
+      "titlar": [
+        "Svandammens Talangshow"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2026-12-19",
+      "plats": "ukk",
+      "kallor": [
+        "c",
         "d",
         "t"
       ],
       "titlar": [
         "Hogwarts Magic Symphony – med Lords of the Sound",
         "Hogwarts Magic Symphony med Lords of the Sound"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2026-12-19",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Svandammens Talangshow"
       ],
       "poang": 1
     },
@@ -4119,6 +4090,49 @@
         "BRUNOZ"
       ],
       "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-01",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "King Falcon",
+        "King Falcon (US)"
+      ],
+      "poang": 0.67
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-02",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Angélique Kidjo & Youssou N’Dour – Chimes of Freedom Tour",
+        "Angélique Kidjo & Youssou N’Dour"
+      ],
+      "poang": 0.63
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-02",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Marcus Berggren – Hittar hem",
+        "Marcus Berggren hittar hem"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -4168,14 +4182,14 @@
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": true,
-      "varde": 10,
+      "varde": 11,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 29,
+      "varde": 30,
       "krav": "minst 5"
     },
     {
@@ -4210,7 +4224,7 @@
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3 %",
+      "varde": "2.7 %",
       "krav": "under 5 %"
     }
   ]

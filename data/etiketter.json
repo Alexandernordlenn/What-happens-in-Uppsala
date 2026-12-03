@@ -1056,6 +1056,70 @@
    "hash": "207ac25586c8",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "kubik-julkalender-foer-unga": {
+   "hash": "ed4e29b69c09",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "utstallning"
+  },
+  "tickster-5yyhup09eykv9yr": {
+   "hash": "a0e82fc84ee4",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-awaw94ckvvpnja2": {
+   "hash": "45455a15861e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-xhkdj8v8yal86v5": {
+   "hash": "3ec9123d9a31",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-5wn373nrvnh896v": {
+   "hash": "07b2cee2d127",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-lnxxxb0ebh06gfn": {
+   "hash": "91c3df65557d",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-p9nl77we0y71uw1": {
+   "hash": "51f81bc39889",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "aktivitet"
+  },
+  "tickster-y59m79y2rhc8vmw": {
+   "hash": "b888b8da345e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-rvel9hk10behmpf": {
+   "hash": "dfa60256e3ff",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-n7xyk63mlgk648g": {
+   "hash": "e9d20c249793",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "aktivitet"
+  },
+  "tickster-28j3dm8ak03xpjn": {
+   "hash": "106ec827850e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-fftwu6un86rh673": {
+   "hash": "30967800466b",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "mat"
   }
  },
  "promptversion": 1
