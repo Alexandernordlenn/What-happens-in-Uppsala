@@ -1120,6 +1120,26 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "mat"
+  },
+  "du-lucia-pa-slottstaket-2026": {
+   "hash": "abf65a355e3e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "missionskyrkan-13567": {
+   "hash": "6221fb0e3ff3",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-48732": {
+   "hash": "a11b588f9b2e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-ax0nwh4dav2z0rt": {
+   "hash": "cf0be53205c9",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

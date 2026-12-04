@@ -1,20 +1,21 @@
 {
-  "matt": "2026-12-03T03:53:26.276Z",
-  "idag": "2026-12-03",
+  "matt": "2026-12-04T05:15:31.813Z",
+  "idag": "2026-12-04",
   "totalt": {
-    "antal": 920,
-    "utanKlockslag": 0.027,
-    "ovrigt": 0.027,
-    "familjUtanAlder": 0.146,
-    "utanOmrade": 0.024,
-    "sammanslagna": 367,
+    "antal": 928,
+    "utanKlockslag": 0.026,
+    "ovrigt": 0.028,
+    "familjUtanAlder": 0.148,
+    "utanOmrade": 0.028,
+    "sammanslagna": 366,
     "pagar14": 18,
-    "borttagnaKurser": 25,
+    "borttagnaKurser": 22,
     "aiEvenemang": 49,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
+      "samma-kalla": 1,
       "serie-uttryckliga-datum": 4,
       "speltid-mot-tillfallen": 8,
       "festival": 27,
@@ -53,12 +54,12 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 107,
+      "antal": 120,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.009,
-      "sammanslagna": 28,
+      "utanOmrade": 0.008,
+      "sammanslagna": 25,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 49,
@@ -66,14 +67,14 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 296,
-      "utanKlockslag": 0.025,
-      "ovrigt": 0.003,
-      "familjUtanAlder": 0.042,
-      "utanOmrade": 0.003,
-      "sammanslagna": 32,
+      "antal": 283,
+      "utanKlockslag": 0.022,
+      "ovrigt": 0.004,
+      "familjUtanAlder": 0.033,
+      "utanOmrade": 0.004,
+      "sammanslagna": 28,
       "pagar14": 4,
-      "borttagnaKurser": 22,
+      "borttagnaKurser": 19,
       "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
@@ -92,12 +93,12 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 61,
+      "antal": 63,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 61,
+      "sammanslagna": 63,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 49,
@@ -105,12 +106,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 71,
+      "antal": 73,
       "utanKlockslag": 0,
-      "ovrigt": 0.042,
+      "ovrigt": 0.027,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 137,
+      "sammanslagna": 138,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 49,
@@ -118,9 +119,9 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 27,
+      "antal": 28,
       "utanKlockslag": 0,
-      "ovrigt": 0.074,
+      "ovrigt": 0.107,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 3,
@@ -131,7 +132,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 22,
+      "antal": 21,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -144,12 +145,12 @@
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 16,
-      "utanKlockslag": 0.786,
+      "antal": 18,
+      "utanKlockslag": 0.625,
       "ovrigt": 0,
-      "familjUtanAlder": 0.5,
-      "utanOmrade": 0,
-      "sammanslagna": 3,
+      "familjUtanAlder": 0.667,
+      "utanOmrade": 0.167,
+      "sammanslagna": 2,
       "pagar14": 1,
       "borttagnaKurser": 0,
       "aiEvenemang": 49,
@@ -186,8 +187,8 @@
       "antal": 212,
       "utanKlockslag": 0.034,
       "ovrigt": 0.08,
-      "familjUtanAlder": 0.96,
-      "utanOmrade": 0.038,
+      "familjUtanAlder": 0.962,
+      "utanOmrade": 0.042,
       "sammanslagna": 227,
       "pagar14": 14,
       "borttagnaKurser": 0,
@@ -196,12 +197,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 207,
+      "antal": 208,
       "utanKlockslag": 0,
-      "ovrigt": 0.034,
-      "familjUtanAlder": 0.719,
-      "utanOmrade": 0.039,
-      "sammanslagna": 201,
+      "ovrigt": 0.029,
+      "familjUtanAlder": 0.735,
+      "utanOmrade": 0.038,
+      "sammanslagna": 204,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 49,
@@ -221,6 +222,18 @@
       "titlar": [
         "Digital skattjakt med Musse & Helium",
         "Musse & Helium – digital skattjakt i Uppsala city"
+      ]
+    },
+    {
+      "regel": "samma-kalla",
+      "dag": "2026-12-10",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "b"
+      ],
+      "titlar": [
+        "Queer bokcirkel"
       ]
     },
     {
@@ -268,17 +281,15 @@
     },
     {
       "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-03",
+      "dag": "2026-12-10",
       "plats": "biotopia",
       "kallor": [
         "u",
-        "n",
         "n",
         "t"
       ],
       "titlar": [
         "Torsdagskul på Biotopia",
-        "Torsdagskul: solsystemet",
         "Torsdagskul: NOBELFEST!",
         "Torsdagskul - Avslutning: Nobelfest!"
       ],
@@ -321,7 +332,7 @@
       "titlar": [
         "Studie i mänskligt beteende"
       ],
-      "tillfallen": 17
+      "tillfallen": 16
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -374,7 +385,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 5
+      "tillfallen": 6
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -796,46 +807,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-03",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Babyrytmik"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-03",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Torsdagsbibblan"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-03",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Torsdagshäng",
-        "Torsdagshäng!"
       ],
       "poang": 1
     },
@@ -1646,20 +1617,6 @@
       "poang": 0.67
     },
     {
-      "regel": "innehaller",
-      "dag": "2026-12-03",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Inställt: Seinabo Sey",
-        "Seinabo Sey"
-      ],
-      "poang": 0.67
-    },
-    {
       "regel": "likhet",
       "dag": "2026-12-04",
       "plats": "missionskyrkan",
@@ -2456,29 +2413,14 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-03",
+      "dag": "2027-04-03",
       "plats": "ukk",
       "kallor": [
         "c",
-        "d",
-        "t"
+        "d"
       ],
       "titlar": [
-        "Inställt: Seinabo Sey",
-        "Seinabo Sey"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-03",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Fröken Elvis Jul"
+        "Pontus Lindman – Levande Begravd"
       ],
       "poang": 1
     },
@@ -2641,11 +2583,10 @@
       "plats": "ukk",
       "kallor": [
         "c",
-        "d",
         "t"
       ],
       "titlar": [
-        "Weeping Willows – Christmas"
+        "Julkonsert med Romeo & Julia Kören"
       ],
       "poang": 1
     },
@@ -2655,10 +2596,11 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Julkonsert med Romeo & Julia Kören"
+        "Weeping Willows – Christmas"
       ],
       "poang": 1
     },
@@ -3492,6 +3434,20 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-09",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Caleb Caudle – Klubb Uffe",
+        "Caleb Caudle - Klubb Uffe"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-10",
       "plats": "katalin",
       "kallor": [
@@ -3679,6 +3635,19 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "t"
+      ],
+      "titlar": [
+        "Bamse och Sjörövarskatten"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-21",
+      "plats": "ukk",
+      "kallor": [
+        "c",
         "d",
         "t"
       ],
@@ -3713,6 +3682,20 @@
       "titlar": [
         "Jesper Lindell & Brunnsvik Sounds – Klubb Uffe",
         "Jesper Lindell & Brunnsvik Sounds - Klubb Uffe"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Musikrörelsen – Den Svenska Proggen",
+        "Musikrörelsen - Den Svenska Proggen"
       ],
       "poang": 1
     },
@@ -4133,6 +4116,34 @@
         "Marcus Berggren hittar hem"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-03",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Pontus Lindman – Levande Begravd"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-03",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Hästpojken",
+        "Hästpojken - Uppsala"
+      ],
+      "poang": 0.5
     }
   ],
   "personer": [
@@ -4175,14 +4186,14 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 23,
+      "varde": 24,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
-      "ok": true,
-      "varde": 11,
+      "ok": false,
+      "varde": 9,
       "krav": "minst 10"
     },
     {
@@ -4196,7 +4207,7 @@
       "person": "Sportfan",
       "namn": "Lag mitt i säsongen har en hemmamatch inom 30 dagar",
       "ok": false,
-      "varde": "Storvreta IBK, Uppsala BoIS dam, Uppsala VBS dam",
+      "varde": "Uppsala BoIS dam, Uppsala VBS dam",
       "krav": "alla"
     },
     {
@@ -4210,21 +4221,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "2.7 %",
+      "varde": "2.8 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.4 %",
+      "varde": "2.8 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "2.7 %",
+      "varde": "2.6 %",
       "krav": "under 5 %"
     }
   ]

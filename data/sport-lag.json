@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-03T03:51:42.181Z",
+  "uppdaterad": "2026-12-04T05:13:46.240Z",
   "antalMatcherIUppsala": 88,
   "lag": [
     {
@@ -49,7 +49,7 @@
       "niva": 1,
       "liga": "SSL herr",
       "antal": 7,
-      "hemmamatcher30": 0,
+      "hemmamatcher30": 1,
       "iSasong": true
     },
     {
