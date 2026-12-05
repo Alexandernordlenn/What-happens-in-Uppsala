@@ -1140,6 +1140,42 @@
    "hash": "cf0be53205c9",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "kubik-judo-fritids-7-8-januari": {
+   "hash": "b3097e71cdce",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "fyrishov-28141": {
+   "hash": "9d815277bb76",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
+  },
+  "fyrishov-4420": {
+   "hash": "23acf093ff22",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
+  },
+  "fyrishov-24583": {
+   "hash": "d71810771347",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
+  },
+  "fyrishov-20984": {
+   "hash": "b7cde080ee7c",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
+  },
+  "tickster-pja9fwtujawpgl4": {
+   "hash": "81c24503e964",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "sport"
   }
  },
  "promptversion": 1
