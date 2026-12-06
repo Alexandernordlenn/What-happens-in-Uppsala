@@ -1,6 +1,6 @@
 {
-  "uppdaterad": "2026-12-05T13:20:19.618Z",
-  "antalMatcherIUppsala": 86,
+  "uppdaterad": "2026-12-06T13:29:05.136Z",
+  "antalMatcherIUppsala": 84,
   "lag": [
     {
       "lag": "IK Sirius",
@@ -69,7 +69,7 @@
       "niva": 1,
       "liga": "Elitserien herr",
       "antal": 8,
-      "hemmamatcher30": 3,
+      "hemmamatcher30": 4,
       "iSasong": true
     },
     {
@@ -98,8 +98,8 @@
       "kon": "herr",
       "niva": 1,
       "liga": "Basketligan herr",
-      "antal": 13,
-      "hemmamatcher30": 3,
+      "antal": 12,
+      "hemmamatcher30": 4,
       "iSasong": true
     },
     {
@@ -128,8 +128,8 @@
       "kon": "herr",
       "niva": 3,
       "liga": "Herr 1",
-      "antal": 7,
-      "hemmamatcher30": 2,
+      "antal": 6,
+      "hemmamatcher30": 1,
       "iSasong": true
     },
     {
