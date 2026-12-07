@@ -1176,6 +1176,17 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "sport"
+  },
+  "kubik-changes-jullovslaeger-2027": {
+   "hash": "0b69c587a882",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "ukk-48819": {
+   "hash": "ce477b882e31",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

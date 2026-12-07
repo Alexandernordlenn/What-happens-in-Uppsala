@@ -1,24 +1,25 @@
 {
-  "matt": "2026-12-06T13:29:31.179Z",
-  "idag": "2026-12-06",
+  "matt": "2026-12-07T15:19:22.831Z",
+  "idag": "2026-12-07",
   "totalt": {
-    "antal": 879,
-    "utanKlockslag": 0.025,
-    "ovrigt": 0.025,
-    "familjUtanAlder": 0.141,
-    "utanOmrade": 0.027,
-    "sammanslagna": 353,
-    "pagar14": 18,
-    "borttagnaKurser": 21,
-    "aiEvenemang": 51,
+    "antal": 878,
+    "utanKlockslag": 0.021,
+    "ovrigt": 0.017,
+    "familjUtanAlder": 0.129,
+    "utanOmrade": 0.021,
+    "sammanslagna": 350,
+    "pagar14": 17,
+    "borttagnaKurser": 17,
+    "aiEvenemang": 48,
     "misstanktaDubbletter": 0,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
-      "serie-uttryckliga-datum": 5,
+      "serie-uttryckliga-datum": 4,
       "speltid-mot-tillfallen": 8,
       "festival": 29,
-      "lika": 155,
-      "innehaller": 33,
+      "lika": 156,
+      "innehaller": 32,
       "likhet": 1,
       "sport": 41
     }
@@ -34,7 +35,7 @@
       "sammanslagna": 41,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -47,33 +48,33 @@
       "sammanslagna": 82,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 114,
+      "antal": 110,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.009,
-      "sammanslagna": 22,
+      "sammanslagna": 21,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 267,
-      "utanKlockslag": 0.02,
+      "antal": 281,
+      "utanKlockslag": 0.015,
       "ovrigt": 0.004,
-      "familjUtanAlder": 0.028,
+      "familjUtanAlder": 0.026,
       "utanOmrade": 0.004,
-      "sammanslagna": 27,
+      "sammanslagna": 24,
       "pagar14": 4,
-      "borttagnaKurser": 18,
-      "aiEvenemang": 51,
+      "borttagnaKurser": 14,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -86,20 +87,20 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 60,
+      "antal": 61,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 61,
+      "sammanslagna": 62,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -112,46 +113,46 @@
       "sammanslagna": 133,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 22,
+      "antal": 23,
       "utanKlockslag": 0,
-      "ovrigt": 0.091,
+      "ovrigt": 0.087,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 2,
+      "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 19,
+      "antal": 18,
       "utanKlockslag": 0,
       "ovrigt": 0,
-      "familjUtanAlder": 1,
+      "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 3,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 18,
-      "utanKlockslag": 0.625,
+      "antal": 17,
+      "utanKlockslag": 0.667,
       "ovrigt": 0,
       "familjUtanAlder": 0.667,
-      "utanOmrade": 0.167,
-      "sammanslagna": 4,
+      "utanOmrade": 0.176,
+      "sammanslagna": 2,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -164,46 +165,46 @@
       "sammanslagna": 35,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "o": {
       "namn": "Billetto",
-      "antal": 3,
+      "antal": 2,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 2,
+      "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 202,
-      "utanKlockslag": 0.03,
-      "ovrigt": 0.069,
+      "antal": 192,
+      "utanKlockslag": 0.018,
+      "ovrigt": 0.052,
       "familjUtanAlder": 0.957,
-      "utanOmrade": 0.05,
+      "utanOmrade": 0.036,
       "sammanslagna": 222,
-      "pagar14": 14,
+      "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 198,
+      "antal": 195,
       "utanKlockslag": 0,
-      "ovrigt": 0.015,
-      "familjUtanAlder": 0.719,
-      "utanOmrade": 0.03,
-      "sammanslagna": 198,
+      "ovrigt": 0,
+      "familjUtanAlder": 0.71,
+      "utanOmrade": 0.015,
+      "sammanslagna": 199,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 51,
+      "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     }
   },
@@ -243,7 +244,6 @@
       "kallor": [
         "u",
         "b",
-        "b",
         "b"
       ],
       "titlar": [
@@ -280,21 +280,6 @@
         "Torsdagskul - Avslutning: Nobelfest!"
       ],
       "serie": "kubik-torsdagskul-paa-biotopia"
-    },
-    {
-      "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-06",
-      "plats": "biotopia",
-      "kallor": [
-        "u",
-        "n",
-        "n"
-      ],
-      "titlar": [
-        "Våra stora Rovdjur",
-        "Anpassad aktivitet: Våra stora rovdjur"
-      ],
-      "serie": "kubik-vaara-stora-rovdjur"
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -1551,20 +1536,6 @@
         "Sloga Uppsala – Köping Stars"
       ],
       "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-06",
-      "plats": "missionskyrkan",
-      "kallor": [
-        "e",
-        "o"
-      ],
-      "titlar": [
-        "Konsert: Bröderna Rongedal Christmas Time Is Near",
-        "Christmas Time Is Near"
-      ],
-      "poang": 0.67
     },
     {
       "regel": "lika",
@@ -3981,14 +3952,27 @@
         "EUSKEFEURAT – maränger och surdeg"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-06",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Shout Out Louds"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
     {
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
-      "ok": false,
-      "varde": 1,
+      "ok": true,
+      "varde": 7,
       "krav": "minst 5"
     },
     {
@@ -4002,14 +3986,14 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "3 av 3",
+      "varde": "10 av 10",
       "krav": "alla"
     },
     {
       "person": "Lisa",
       "namn": "Konst & museum, raden \"Pågår\": andel utställningar",
       "ok": true,
-      "varde": "100 % (13 av 13)",
+      "varde": "100 % (12 av 12)",
       "krav": "minst 80 %"
     },
     {
@@ -4023,21 +4007,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 23,
+      "varde": 24,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
-      "ok": true,
-      "varde": 10,
+      "ok": false,
+      "varde": 9,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 28,
+      "varde": 27,
       "krav": "minst 5"
     },
     {
@@ -4058,21 +4042,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "2.5 %",
+      "varde": "1.7 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.7 %",
+      "varde": "2.1 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "2.5 %",
+      "varde": "2.1 %",
       "krav": "under 5 %"
     }
   ]
