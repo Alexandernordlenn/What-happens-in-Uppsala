@@ -1,25 +1,25 @@
 {
-  "matt": "2026-12-07T15:19:22.831Z",
-  "idag": "2026-12-07",
+  "matt": "2026-12-08T15:31:44.344Z",
+  "idag": "2026-12-08",
   "totalt": {
-    "antal": 878,
-    "utanKlockslag": 0.021,
-    "ovrigt": 0.017,
-    "familjUtanAlder": 0.129,
-    "utanOmrade": 0.021,
-    "sammanslagna": 350,
+    "antal": 869,
+    "utanKlockslag": 0.025,
+    "ovrigt": 0.018,
+    "familjUtanAlder": 0.133,
+    "utanOmrade": 0.022,
+    "sammanslagna": 349,
     "pagar14": 17,
     "borttagnaKurser": 17,
-    "aiEvenemang": 48,
+    "aiEvenemang": 47,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 4,
-      "speltid-mot-tillfallen": 8,
+      "speltid-mot-tillfallen": 7,
       "festival": 29,
       "lika": 156,
-      "innehaller": 32,
+      "innehaller": 31,
       "likhet": 1,
       "sport": 41
     }
@@ -35,46 +35,46 @@
       "sammanslagna": 41,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 104,
+      "antal": 105,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 82,
+      "sammanslagna": 83,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 110,
+      "antal": 105,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.009,
-      "sammanslagna": 21,
+      "utanOmrade": 0.01,
+      "sammanslagna": 20,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 281,
-      "utanKlockslag": 0.015,
+      "antal": 270,
+      "utanKlockslag": 0.012,
       "ovrigt": 0.004,
-      "familjUtanAlder": 0.026,
+      "familjUtanAlder": 0.023,
       "utanOmrade": 0.004,
-      "sammanslagna": 24,
+      "sammanslagna": 23,
       "pagar14": 4,
       "borttagnaKurser": 14,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -87,25 +87,25 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 61,
+      "antal": 62,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 62,
+      "sammanslagna": 63,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 69,
+      "antal": 70,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -113,20 +113,20 @@
       "sammanslagna": 133,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 23,
+      "antal": 22,
       "utanKlockslag": 0,
-      "ovrigt": 0.087,
+      "ovrigt": 0.091,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -139,20 +139,20 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 3,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 17,
-      "utanKlockslag": 0.667,
+      "antal": 21,
+      "utanKlockslag": 0.737,
       "ovrigt": 0,
       "familjUtanAlder": 0.667,
-      "utanOmrade": 0.176,
+      "utanOmrade": 0.143,
       "sammanslagna": 2,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -165,7 +165,7 @@
       "sammanslagna": 35,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -178,33 +178,33 @@
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 192,
-      "utanKlockslag": 0.018,
+      "antal": 191,
+      "utanKlockslag": 0.019,
       "ovrigt": 0.052,
       "familjUtanAlder": 0.957,
-      "utanOmrade": 0.036,
-      "sammanslagna": 222,
+      "utanOmrade": 0.037,
+      "sammanslagna": 221,
       "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 195,
+      "antal": 196,
       "utanKlockslag": 0,
-      "ovrigt": 0,
+      "ovrigt": 0.005,
       "familjUtanAlder": 0.71,
-      "utanOmrade": 0.015,
-      "sammanslagna": 199,
+      "utanOmrade": 0.02,
+      "sammanslagna": 198,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     }
   },
@@ -239,7 +239,7 @@
     },
     {
       "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-07",
+      "dag": "2026-12-14",
       "plats": "gottsundabib",
       "kallor": [
         "u",
@@ -371,20 +371,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 6
-    },
-    {
-      "regel": "speltid-mot-tillfallen",
-      "dag": "2027-02-06",
-      "plats": "katalin",
-      "kallor": [
-        "t",
-        "l"
-      ],
-      "titlar": [
-        "Greczula"
-      ],
-      "tillfallen": 2
+      "tillfallen": 7
     },
     {
       "regel": "festival",
@@ -822,20 +809,6 @@
         "Hörlurar på!"
       ],
       "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-08",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund på svenska för barn 1–3 år",
-        "Sagostund för barn 1-3 år"
-      ],
-      "poang": 0.83
     },
     {
       "regel": "lika",
@@ -1953,9 +1926,7 @@
       "plats": "katalin",
       "kallor": [
         "l",
-        "d",
-        "t",
-        "t"
+        "d"
       ],
       "titlar": [
         "Greczula",
@@ -2300,33 +2271,6 @@
       ],
       "titlar": [
         "EUSKEFEURAT – Maränger och surdeg"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-07",
-      "plats": "slottshist",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Dolda rum: Rikssalen och drottning Kristina"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-07",
-      "plats": "parksnackan",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "En julkväll med Jöback",
-        "En Julkväll med Jöback"
       ],
       "poang": 1
     },
@@ -3174,6 +3118,21 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-06",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Greczula",
+        "Greczula – LOVE = TOUR"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-09",
       "plats": "katalin",
       "kallor": [
@@ -3965,6 +3924,20 @@
         "Shout Out Louds"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-07",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "DOKTOR GLAS – en monolog med Jens Hultén",
+        "DOKTOR GLAS - en monolog med Jens Hultén"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -4007,7 +3980,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 24,
+      "varde": 23,
       "krav": "minst 10"
     },
     {
@@ -4021,14 +3994,14 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 27,
+      "varde": 29,
       "krav": "minst 5"
     },
     {
       "person": "Sportfan",
       "namn": "Lag mitt i säsongen har en hemmamatch inom 30 dagar",
       "ok": false,
-      "varde": "Uppsala BoIS dam, Uppsala VBS dam",
+      "varde": "IK Sirius bandy, IK Sirius bandy dam, Uppsala BoIS dam, Uppsala Basket, Sloga Uppsala, Uppsala Basket dam, Uppsala HK, Uppsala VBS, Uppsala VBS dam",
       "krav": "alla"
     },
     {
@@ -4042,21 +4015,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.7 %",
+      "varde": "1.8 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.1 %",
+      "varde": "2.2 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "2.1 %",
+      "varde": "2.5 %",
       "krav": "under 5 %"
     }
   ]

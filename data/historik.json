@@ -2,10 +2,6 @@
   "stadsteatern": {
     "antal": [
       {
-        "datum": "2026-11-23",
-        "antal": 159
-      },
-      {
         "datum": "2026-11-24",
         "antal": 177
       },
@@ -56,21 +52,21 @@
       {
         "datum": "2026-12-07",
         "antal": 166
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 166
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 166,
       "status": "ok"
     }
   },
   "destination-uppsala": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 134
-      },
       {
         "datum": "2026-11-24",
         "antal": 134
@@ -122,21 +118,21 @@
       {
         "datum": "2026-12-07",
         "antal": 149
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 147
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 149,
+      "datum": "2026-12-08",
+      "antal": 147,
       "status": "ok"
     }
   },
   "tickster": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 252
-      },
       {
         "datum": "2026-11-24",
         "antal": 255
@@ -188,12 +184,16 @@
       {
         "datum": "2026-12-07",
         "antal": 287
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 291
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 287,
+      "datum": "2026-12-08",
+      "antal": 291,
       "status": "ok"
     }
   },
@@ -266,10 +266,6 @@
   "kubik": {
     "antal": [
       {
-        "datum": "2026-11-23",
-        "antal": 137
-      },
-      {
         "datum": "2026-11-24",
         "antal": 139
       },
@@ -320,12 +316,16 @@
       {
         "datum": "2026-12-07",
         "antal": 94
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 91
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 94,
+      "datum": "2026-12-08",
+      "antal": 91,
       "status": "ok"
     }
   },
@@ -388,19 +388,15 @@
         "antal": 84
       }
     ],
-    "dagarBehallen": 0,
+    "dagarBehallen": 1,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 84,
-      "status": "ok"
+      "datum": "2026-12-08",
+      "antal": 26,
+      "status": "behallen"
     }
   },
   "bibliotek": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 165
-      },
       {
         "datum": "2026-11-24",
         "antal": 160
@@ -452,21 +448,21 @@
       {
         "datum": "2026-12-07",
         "antal": 134
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 128
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 134,
+      "datum": "2026-12-08",
+      "antal": 128,
       "status": "ok"
     }
   },
   "katalin": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 93
-      },
       {
         "datum": "2026-11-24",
         "antal": 93
@@ -518,21 +514,21 @@
       {
         "datum": "2026-12-07",
         "antal": 80
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 80
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 80,
       "status": "ok"
     }
   },
   "missionskyrkan": {
     "antal": [
-      {
-        "datum": "2026-11-20",
-        "antal": 38
-      },
       {
         "datum": "2026-11-21",
         "antal": 36
@@ -584,21 +580,21 @@
       {
         "datum": "2026-12-07",
         "antal": 23
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 22
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 23,
+      "datum": "2026-12-08",
+      "antal": 22,
       "status": "ok"
     }
   },
   "bror-hjorths-hus": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 24
-      },
       {
         "datum": "2026-11-24",
         "antal": 25
@@ -650,21 +646,21 @@
       {
         "datum": "2026-12-07",
         "antal": 21
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 21
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 21,
       "status": "ok"
     }
   },
   "biotopia": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 20
-      },
       {
         "datum": "2026-11-24",
         "antal": 20
@@ -716,21 +712,21 @@
       {
         "datum": "2026-12-07",
         "antal": 17
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 24
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 17,
+      "datum": "2026-12-08",
+      "antal": 24,
       "status": "ok"
     }
   },
   "musik-i-uppland": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 16
-      },
       {
         "datum": "2026-11-24",
         "antal": 16
@@ -782,21 +778,21 @@
       {
         "datum": "2026-12-07",
         "antal": 15
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 15
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 15,
       "status": "ok"
     }
   },
   "ukk": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 98
-      },
       {
         "datum": "2026-11-24",
         "antal": 100
@@ -848,21 +844,21 @@
       {
         "datum": "2026-12-07",
         "antal": 99
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 100
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
-      "antal": 99,
+      "datum": "2026-12-08",
+      "antal": 100,
       "status": "ok"
     }
   },
   "fyrishov": {
     "antal": [
-      {
-        "datum": "2026-11-23",
-        "antal": 44
-      },
       {
         "datum": "2026-11-24",
         "antal": 44
@@ -914,11 +910,15 @@
       {
         "datum": "2026-12-07",
         "antal": 47
+      },
+      {
+        "datum": "2026-12-08",
+        "antal": 47
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 47,
       "status": "ok"
     }
@@ -982,9 +982,9 @@
         "antal": 3
       }
     ],
-    "dagarBehallen": 1,
+    "dagarBehallen": 2,
     "senaste": {
-      "datum": "2026-12-07",
+      "datum": "2026-12-08",
       "antal": 2,
       "status": "behallen"
     }
