@@ -1197,6 +1197,56 @@
    "hash": "568b19ab39b0",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "kubik-jullovet-paa-graenby-allaktivitetshus": {
+   "hash": "287f380ee87e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "period"
+  },
+  "kubik-jullov-paa-graenby-och-loetens-fritidsgaard": {
+   "hash": "c74e43f9d2df",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "period"
+  },
+  "kubik-jullovsbio-paa-fyrisbiografen": {
+   "hash": "e380b776413c",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "utstallning"
+  },
+  "kubik-jullovscamp-med-procyon-bk": {
+   "hash": "51125e4d4507",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "period"
+  },
+  "kubik-jullovs-lan-paa-fritidsgaardarna": {
+   "hash": "12deeb3f2891",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "aktivitet"
+  },
+  "kubik-spela-schack": {
+   "hash": "1c0dbc7a9ec7",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "aterkommande",
+   "serie": {
+    "dagar": [
+     "må",
+     "ti",
+     "on",
+     "to",
+     "fr"
+    ]
+   }
+  },
+  "tickster-z71zu0nrz2ew3r1": {
+   "hash": "1c8ceb2795a6",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1
