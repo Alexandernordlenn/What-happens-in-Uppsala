@@ -356,7 +356,7 @@
    "promptversion": 1
   },
   "ukk-44522": {
-   "hash": "8586b00da319",
+   "hash": "30c8a085b145",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
   },
@@ -1247,6 +1247,22 @@
    "hash": "1c8ceb2795a6",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "billetto-2028720": {
+   "hash": "3987e0db634d",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "kubik-jullov-paa-lindbackens-fritidsgaard": {
+   "hash": "7684ab29d389",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "kubik-jullovs-lan-paa-fritidsgaardarna-2": {
+   "hash": "e73bf5397929",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "aktivitet"
   }
  },
  "promptversion": 1

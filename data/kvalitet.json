@@ -1,25 +1,25 @@
 {
-  "matt": "2026-12-09T17:57:56.293Z",
-  "idag": "2026-12-09",
+  "matt": "2026-12-10T19:43:49.492Z",
+  "idag": "2026-12-10",
   "totalt": {
-    "antal": 865,
-    "utanKlockslag": 0.031,
-    "ovrigt": 0.02,
-    "familjUtanAlder": 0.126,
-    "utanOmrade": 0.03,
-    "sammanslagna": 341,
+    "antal": 844,
+    "utanKlockslag": 0.03,
+    "ovrigt": 0.019,
+    "familjUtanAlder": 0.128,
+    "utanOmrade": 0.032,
+    "sammanslagna": 334,
     "pagar14": 18,
     "borttagnaKurser": 16,
-    "aiEvenemang": 53,
+    "aiEvenemang": 54,
     "misstanktaDubbletter": 0,
-    "aiTackning": 0.875,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
-      "serie-uttryckliga-datum": 2,
+      "serie-uttryckliga-datum": 1,
       "speltid-mot-tillfallen": 7,
-      "festival": 28,
-      "lika": 156,
-      "innehaller": 31,
+      "festival": 26,
+      "lika": 150,
+      "innehaller": 33,
       "likhet": 1,
       "sport": 40
     }
@@ -27,20 +27,20 @@
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 83,
+      "antal": 82,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.036,
+      "utanOmrade": 0.037,
       "sammanslagna": 40,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 103,
+      "antal": 104,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -48,33 +48,33 @@
       "sammanslagna": 81,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 94,
+      "antal": 84,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.011,
-      "sammanslagna": 17,
+      "utanOmrade": 0.012,
+      "sammanslagna": 14,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 280,
-      "utanKlockslag": 0.031,
-      "ovrigt": 0.007,
-      "familjUtanAlder": 0.018,
-      "utanOmrade": 0.029,
-      "sammanslagna": 20,
+      "antal": 267,
+      "utanKlockslag": 0.032,
+      "ovrigt": 0.004,
+      "familjUtanAlder": 0.015,
+      "utanOmrade": 0.03,
+      "sammanslagna": 15,
       "pagar14": 4,
       "borttagnaKurser": 13,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -87,12 +87,12 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 60,
+      "antal": 59,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -100,20 +100,20 @@
       "sammanslagna": 62,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 70,
+      "antal": 71,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 133,
+      "sammanslagna": 128,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "e": {
@@ -126,12 +126,12 @@
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 18,
+      "antal": 15,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -139,20 +139,20 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 3,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 21,
-      "utanKlockslag": 0.737,
+      "antal": 19,
+      "utanKlockslag": 0.706,
       "ovrigt": 0,
       "familjUtanAlder": 0.667,
-      "utanOmrade": 0.143,
-      "sammanslagna": 2,
+      "utanOmrade": 0.158,
+      "sammanslagna": 1,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -165,46 +165,46 @@
       "sammanslagna": 34,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "o": {
       "namn": "Billetto",
-      "antal": 1,
+      "antal": 2,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 0,
+      "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 188,
+      "antal": 190,
       "utanKlockslag": 0.019,
       "ovrigt": 0.053,
       "familjUtanAlder": 0.957,
-      "utanOmrade": 0.037,
-      "sammanslagna": 217,
+      "utanOmrade": 0.042,
+      "sammanslagna": 215,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 198,
+      "antal": 197,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.719,
       "utanOmrade": 0.02,
-      "sammanslagna": 197,
+      "sammanslagna": 192,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 53,
+      "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     }
   },
@@ -236,22 +236,6 @@
         "Spela schack"
       ],
       "serie": "kubik-spela-schack-ht26-gottsunda"
-    },
-    {
-      "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-10",
-      "plats": "biotopia",
-      "kallor": [
-        "u",
-        "n",
-        "t"
-      ],
-      "titlar": [
-        "Torsdagskul på Biotopia",
-        "Torsdagskul: NOBELFEST!",
-        "Torsdagskul - Avslutning: Nobelfest!"
-      ],
-      "serie": "kubik-torsdagskul-paa-biotopia"
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -303,7 +287,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 22
+      "tillfallen": 21
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -343,7 +327,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 7
+      "tillfallen": 8
     },
     {
       "regel": "festival",
@@ -380,22 +364,6 @@
         "d",
         "c",
         "c",
-        "c"
-      ],
-      "titlar": [
-        "Jul med Cirkus Cirkör",
-        "Jul med Cirkus Cirkör: Årets mest oväntade julbord"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-09",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "c",
-        "c",
-        "c",
         "t"
       ],
       "titlar": [
@@ -409,7 +377,6 @@
       "plats": "ukk",
       "kallor": [
         "d",
-        "c",
         "c",
         "c",
         "t",
@@ -428,26 +395,6 @@
         "d",
         "c",
         "c",
-        "c",
-        "t",
-        "t",
-        "t"
-      ],
-      "titlar": [
-        "Jul med Cirkus Cirkör",
-        "Jul med Cirkus Cirkör: Årets mest oväntade julbord"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-09",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "c",
-        "c",
-        "c",
-        "t",
         "t",
         "t",
         "t"
@@ -785,46 +732,6 @@
       ],
       "titlar": [
         "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Babyrytmik"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Torsdagsbibblan"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Torsdagshäng",
-        "Torsdagshäng!"
       ],
       "poang": 1
     },
@@ -1463,40 +1370,14 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-09",
-      "plats": "ukk",
+      "dag": "2026-12-15",
+      "plats": "katalin",
       "kallor": [
-        "c",
-        "d"
+        "l",
+        "o"
       ],
       "titlar": [
-        "Weeping Willows – Christmas"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Thomas Järvheden – Sveriges roligaste julkonsert"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Julkonsert med Romeo & Julia Kören"
+        "Klubb Uffe firar jul"
       ],
       "poang": 1
     },
@@ -1536,7 +1417,6 @@
         "d"
       ],
       "titlar": [
-        "Barnens Julvärld med Nassim Al fakir",
         "Barnens Julvärld med Nassim Al Fakir"
       ],
       "poang": 1
@@ -2213,42 +2093,29 @@
       "poang": 1
     },
     {
-      "regel": "lika",
-      "dag": "2026-12-09",
+      "regel": "innehaller",
+      "dag": "2027-04-09",
       "plats": "ukk",
       "kallor": [
         "c",
-        "t"
+        "d"
       ],
       "titlar": [
-        "Julkonsert med Romeo & Julia Kören"
+        "Mårten Cvetkovic 2 – En hyllning och roast av våra olikheter som människor",
+        "Mårten Cvetkovic 2"
       ],
-      "poang": 1
+      "poang": 0.33
     },
     {
       "regel": "lika",
-      "dag": "2026-12-09",
+      "dag": "2027-04-09",
       "plats": "ukk",
       "kallor": [
         "c",
-        "d",
-        "t"
+        "d"
       ],
       "titlar": [
-        "Weeping Willows – Christmas"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-09",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Markus Ahlberg Konsert och jamsession!!!!"
+        "Björn Rosenström – 30 jävla år"
       ],
       "poang": 1
     },
@@ -2258,9 +2125,7 @@
       "plats": "biotopia",
       "kallor": [
         "n",
-        "t",
-        "u",
-        "u"
+        "t"
       ],
       "titlar": [
         "Torsdagskul: NOBELFEST!",
@@ -2273,7 +2138,6 @@
       "dag": "2026-12-10",
       "plats": "ukk",
       "kallor": [
-        "c",
         "d",
         "t"
       ],
@@ -2287,7 +2151,6 @@
       "dag": "2026-12-10",
       "plats": "ukk",
       "kallor": [
-        "c",
         "d",
         "t"
       ],
@@ -2315,11 +2178,10 @@
       "plats": "ukk",
       "kallor": [
         "c",
-        "d",
         "t"
       ],
       "titlar": [
-        "LABERO – A Magic Night"
+        "Jul med Franska Trion"
       ],
       "poang": 1
     },
@@ -2329,10 +2191,11 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
-        "Jul med Franska Trion"
+        "LABERO – A Magic Night"
       ],
       "poang": 1
     },
@@ -2373,8 +2236,8 @@
         "t"
       ],
       "titlar": [
-        "Barnens Julvärld med Nassim Al fakir",
-        "Barnens Julvärld med Nassim Al Fakir"
+        "Barnens Julvärld med Nassim Al Fakir",
+        "Barnens Julvärld med Nassim Al fakir"
       ],
       "poang": 1
     },
@@ -3875,6 +3738,35 @@
         "DOKTOR GLAS - en monolog med Jens Hultén"
       ],
       "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-09",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Mårten Cvetkovic 2 – En hyllning och roast av våra olikheter som människor",
+        "Mårten Cvetkovic 2"
+      ],
+      "poang": 0.33
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-09",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Björn Rosenström – 30 jävla år"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3917,21 +3809,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 23,
+      "varde": 22,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
-      "ok": false,
-      "varde": 6,
+      "ok": true,
+      "varde": 12,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 32,
+      "varde": 33,
       "krav": "minst 5"
     },
     {
@@ -3952,21 +3844,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "2 %",
+      "varde": "1.9 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "3 %",
+      "varde": "3.2 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3.1 %",
+      "varde": "3 %",
       "krav": "under 5 %"
     }
   ]
