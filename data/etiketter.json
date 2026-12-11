@@ -1263,6 +1263,11 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "aktivitet"
+  },
+  "kubik-fotbollskvaell-i-vaestra-stenhagenskolans-idrottshall-2027-01-08-2100": {
+   "hash": "2703e0b2c757",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

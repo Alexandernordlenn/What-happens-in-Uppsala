@@ -1,13 +1,13 @@
 {
-  "matt": "2026-12-10T19:43:49.492Z",
-  "idag": "2026-12-10",
+  "matt": "2026-12-11T20:52:04.676Z",
+  "idag": "2026-12-11",
   "totalt": {
-    "antal": 844,
-    "utanKlockslag": 0.03,
-    "ovrigt": 0.019,
-    "familjUtanAlder": 0.128,
-    "utanOmrade": 0.032,
-    "sammanslagna": 334,
+    "antal": 817,
+    "utanKlockslag": 0.041,
+    "ovrigt": 0.02,
+    "familjUtanAlder": 0.134,
+    "utanOmrade": 0.031,
+    "sammanslagna": 293,
     "pagar14": 18,
     "borttagnaKurser": 16,
     "aiEvenemang": 54,
@@ -16,23 +16,22 @@
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 1,
-      "speltid-mot-tillfallen": 7,
-      "festival": 26,
+      "speltid-mot-tillfallen": 8,
+      "festival": 25,
       "lika": 150,
-      "innehaller": 33,
       "likhet": 1,
-      "sport": 40
+      "innehaller": 33
     }
   },
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 82,
+      "antal": 25,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.037,
-      "sammanslagna": 40,
+      "utanOmrade": 0,
+      "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -53,12 +52,12 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 84,
+      "antal": 83,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.012,
-      "sammanslagna": 14,
+      "sammanslagna": 13,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -66,14 +65,14 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 267,
-      "utanKlockslag": 0.032,
+      "antal": 258,
+      "utanKlockslag": 0.033,
       "ovrigt": 0.004,
-      "familjUtanAlder": 0.015,
-      "utanOmrade": 0.03,
-      "sammanslagna": 15,
+      "familjUtanAlder": 0.012,
+      "utanOmrade": 0.027,
+      "sammanslagna": 14,
       "pagar14": 4,
-      "borttagnaKurser": 13,
+      "borttagnaKurser": 11,
       "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
@@ -92,12 +91,12 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
+      "antal": 60,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 62,
+      "sammanslagna": 63,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -105,12 +104,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 71,
+      "antal": 72,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 128,
+      "sammanslagna": 129,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -118,9 +117,9 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 21,
+      "antal": 18,
       "utanKlockslag": 0,
-      "ovrigt": 0.095,
+      "ovrigt": 0.111,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 1,
@@ -131,25 +130,25 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 15,
+      "antal": 14,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 0,
       "pagar14": 0,
-      "borttagnaKurser": 3,
+      "borttagnaKurser": 5,
       "aiEvenemang": 54,
       "misstanktaDubbletter": 0
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 19,
-      "utanKlockslag": 0.706,
+      "antal": 18,
+      "utanKlockslag": 0.75,
       "ovrigt": 0,
-      "familjUtanAlder": 0.667,
-      "utanOmrade": 0.158,
-      "sammanslagna": 1,
+      "familjUtanAlder": 1,
+      "utanOmrade": 0.167,
+      "sammanslagna": 0,
       "pagar14": 1,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -162,7 +161,7 @@
       "ovrigt": 0.07,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 34,
+      "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -183,12 +182,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 190,
-      "utanKlockslag": 0.019,
+      "antal": 188,
+      "utanKlockslag": 0.069,
       "ovrigt": 0.053,
       "familjUtanAlder": 0.957,
-      "utanOmrade": 0.042,
-      "sammanslagna": 215,
+      "utanOmrade": 0.048,
+      "sammanslagna": 204,
       "pagar14": 14,
       "borttagnaKurser": 0,
       "aiEvenemang": 54,
@@ -196,11 +195,11 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 197,
+      "antal": 203,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.719,
-      "utanOmrade": 0.02,
+      "familjUtanAlder": 0.758,
+      "utanOmrade": 0.025,
       "sammanslagna": 192,
       "pagar14": 0,
       "borttagnaKurser": 0,
@@ -274,7 +273,7 @@
       "titlar": [
         "Studie i mänskligt beteende"
       ],
-      "tillfallen": 12
+      "tillfallen": 11
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -287,7 +286,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 21
+      "tillfallen": 20
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -327,7 +326,20 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 8
+      "tillfallen": 9
+    },
+    {
+      "regel": "speltid-mot-tillfallen",
+      "dag": "2027-04-10",
+      "plats": "stadsteatern",
+      "kallor": [
+        "d",
+        "s"
+      ],
+      "titlar": [
+        "Berlin Alexanderplatz"
+      ],
+      "tillfallen": 1
     },
     {
       "regel": "festival",
@@ -349,21 +361,6 @@
       "kallor": [
         "d",
         "c",
-        "c"
-      ],
-      "titlar": [
-        "Jul med Cirkus Cirkör",
-        "Jul med Cirkus Cirkör: Årets mest oväntade julbord"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-09",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "c",
-        "c",
         "t"
       ],
       "titlar": [
@@ -378,24 +375,6 @@
       "kallor": [
         "d",
         "c",
-        "c",
-        "t",
-        "t"
-      ],
-      "titlar": [
-        "Jul med Cirkus Cirkör",
-        "Jul med Cirkus Cirkör: Årets mest oväntade julbord"
-      ]
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-09",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "c",
-        "c",
-        "t",
         "t",
         "t"
       ],
@@ -686,6 +665,18 @@
     },
     {
       "regel": "festival",
+      "dag": "2027-01-22",
+      "plats": "ukk",
+      "kallor": [
+        "t",
+        "c"
+      ],
+      "titlar": [
+        "Eden Rock Festival – Winter Edition 2027"
+      ]
+    },
+    {
+      "regel": "festival",
       "dag": "2027-01-30",
       "plats": "ukk",
       "kallor": [
@@ -734,20 +725,6 @@
         "Hörlurar på!"
       ],
       "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-11",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Julmys!",
-        "Julmys med Ako"
-      ],
-      "poang": 0.5
     },
     {
       "regel": "lika",
@@ -940,435 +917,6 @@
       "poang": 0.5
     },
     {
-      "regel": "sport",
-      "dag": "2026-12-11",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – BC Luleå"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-12",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Södertälje BBK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-13",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Lunds VK",
-        "Uppsala Volleyboll – Lunds VK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-19",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala HK – RP IF Linköping"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-19",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – BC Luleå"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-20",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Örkelljunga VK",
-        "Uppsala Volleyboll – Örkelljunga VK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-30",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Norrköping Dolphins"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-05",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Sloga Uppsala",
-        "Uppsala Basket – Sloga Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-09",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Köping Stars",
-        "Uppsala Basket – Köping Stars 9 januari"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-10",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Vingåkers VBK",
-        "Uppsala Volleyboll – Vingåkers VK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-10",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Borås Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-16",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala HK – Enköpings HF"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-18",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Umeå Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-19",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Jämtland Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-25",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Norrköping Dolphins"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-26",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – BC Luleå"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-30",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala HK – Sannadals SK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-31",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Sollentuna VK",
-        "Uppsala Volleyboll – Sollentuna VK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-05",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Södertälje BBK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-09",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Uppsala Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-12",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Nässjö Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-13",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Floby VK",
-        "Uppsala Volleyboll – Floby VBK"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-13",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Köping Stars"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-21",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – VBF RIG Falköping",
-        "Uppsala Volleyboll – VBF RIG Falköping"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-28",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala VBS – Hästhagen IF",
-        "Uppsala Volleyboll – Hästhagen IF Volleyboll"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-04",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – BC Luleå"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-06",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala HK – Bodens BK HF",
-        "Uppsala HK – Boden BK HF"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-09",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Sloga Uppsala",
-        "Uppsala Basket – Sloga Basket 9 mars"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-17",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Umeå Basket"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-19",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala Basket – Norrköping Dolphins",
-        "Uppsala Basket – Norrköping Dolphins 19 mars"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-20",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Uppsala HK – HK Cliff"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-03-20",
-      "plats": "fyrishov",
-      "kallor": [
-        "i",
-        "f"
-      ],
-      "titlar": [
-        "Sloga Uppsala – Nässjö Basket",
-        "Sloga Uppsala – Köping Stars"
-      ],
-      "poang": 1
-    },
-    {
       "regel": "lika",
       "dag": "2026-12-15",
       "plats": "katalin",
@@ -1378,33 +926,6 @@
       ],
       "titlar": [
         "Klubb Uffe firar jul"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2026-12-11",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Västerås SK",
-        "Bandy: IK Sirius – Västerås"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-11",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "LABERO – A Magic Night"
       ],
       "poang": 1
     },
@@ -1503,34 +1024,6 @@
       "poang": 1
     },
     {
-      "regel": "sport",
-      "dag": "2026-12-26",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Hammarby IF",
-        "Bandy: IK Sirius – Hammarby"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-02",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Åby/Tjureda IF",
-        "Bandy: IK Sirius – Åby Tjureda"
-      ],
-      "poang": 1
-    },
-    {
       "regel": "innehaller",
       "dag": "2027-01-05",
       "plats": "ukk",
@@ -1544,34 +1037,6 @@
         "Trettondagsafton 2027 – Uppsala Kammarorkester"
       ],
       "poang": 0.33
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-05",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Bollnäs GOIF BF",
-        "Bandy: IK Sirius – Bollnäs"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-15",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Frillesås BK",
-        "Bandy: IK Sirius – Frillesås"
-      ],
-      "poang": 1
     },
     {
       "regel": "lika",
@@ -1600,20 +1065,6 @@
         "Poste Restante"
       ],
       "poang": 0.5
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-01-27",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Broberg/Söderhamn BIF",
-        "Bandy: IK Sirius – Broberg"
-      ],
-      "poang": 1
     },
     {
       "regel": "innehaller",
@@ -1698,20 +1149,6 @@
       "poang": 0.5
     },
     {
-      "regel": "sport",
-      "dag": "2027-02-05",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Villa-Lidköping BK",
-        "Bandy: IK Sirius – Villa Lidköping"
-      ],
-      "poang": 1
-    },
-    {
       "regel": "lika",
       "dag": "2027-02-05",
       "plats": "ukk",
@@ -1762,20 +1199,6 @@
       ],
       "titlar": [
         "Molly Hammar – Livsvittne"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "sport",
-      "dag": "2027-02-12",
-      "plats": "studenternas",
-      "kallor": [
-        "i",
-        "d"
-      ],
-      "titlar": [
-        "IK Sirius – Sandvikens AIK",
-        "Bandy: IK Sirius – Sandviken"
       ],
       "poang": 1
     },
@@ -2120,55 +1543,15 @@
       "poang": 1
     },
     {
-      "regel": "innehaller",
-      "dag": "2026-12-10",
-      "plats": "biotopia",
-      "kallor": [
-        "n",
-        "t"
-      ],
-      "titlar": [
-        "Torsdagskul: NOBELFEST!",
-        "Torsdagskul - Avslutning: Nobelfest!"
-      ],
-      "poang": 0.67
-    },
-    {
       "regel": "lika",
-      "dag": "2026-12-10",
+      "dag": "2027-04-10",
       "plats": "ukk",
       "kallor": [
-        "d",
-        "t"
+        "c",
+        "d"
       ],
       "titlar": [
-        "Thomas Järvheden – Sveriges roligaste julkonsert"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Julkonsert med Romeo & Julia Kören"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-10",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "ÅRET ÄR 2026 | ståupp med Johannes Finnlaugsson"
+        "Hör här! (Försöker göra livepodd)"
       ],
       "poang": 1
     },
@@ -2177,20 +1560,6 @@
       "dag": "2026-12-11",
       "plats": "ukk",
       "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Jul med Franska Trion"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-11",
-      "plats": "ukk",
-      "kallor": [
-        "c",
         "d",
         "t"
       ],
@@ -2390,6 +1759,20 @@
         "The Crown"
       ],
       "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2026-12-17",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Julkonsert",
+        "Julkonsert på Katalins Bakficka"
+      ],
+      "poang": 0.5
     },
     {
       "regel": "innehaller",
@@ -2844,6 +2227,20 @@
         "Ane Brun – I Thought We Were The Same Tour"
       ],
       "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-02-03",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Robert Gustafsson & Niklas Källner – Dialekter, typer och lite dårskap",
+        "Dialekter, typer och lite dårskap"
+      ],
+      "poang": 0.5
     },
     {
       "regel": "lika",
@@ -3767,6 +3164,59 @@
         "Björn Rosenström – 30 jävla år"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-10",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Hör här! (Försöker göra livepodd)"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-10",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Hör här! (Försöker göra livepodd)"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-10",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Adolphson & Falk – Ferlinfynd & Hits"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-10",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Labyrint"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3816,14 +3266,14 @@
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": true,
-      "varde": 12,
+      "varde": 10,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 33,
+      "varde": 34,
       "krav": "minst 5"
     },
     {
@@ -3844,21 +3294,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.9 %",
+      "varde": "2 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "3.2 %",
+      "varde": "3.1 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3 %",
+      "varde": "4.1 %",
       "krav": "under 5 %"
     }
   ]
