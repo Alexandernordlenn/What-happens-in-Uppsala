@@ -1,23 +1,23 @@
 {
-  "matt": "2026-12-12T19:39:39.930Z",
-  "idag": "2026-12-12",
+  "matt": "2026-12-13T19:05:20.989Z",
+  "idag": "2026-12-13",
   "totalt": {
-    "antal": 793,
-    "utanKlockslag": 0.04,
-    "ovrigt": 0.019,
-    "familjUtanAlder": 0.131,
-    "utanOmrade": 0.03,
-    "sammanslagna": 285,
+    "antal": 782,
+    "utanKlockslag": 0.039,
+    "ovrigt": 0.017,
+    "familjUtanAlder": 0.125,
+    "utanOmrade": 0.029,
+    "sammanslagna": 272,
     "pagar14": 19,
     "borttagnaKurser": 16,
-    "aiEvenemang": 52,
+    "aiEvenemang": 50,
     "misstanktaDubbletter": 0,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "serie-uttryckliga-datum": 1,
       "speltid-mot-tillfallen": 8,
-      "festival": 23,
-      "lika": 146,
+      "festival": 22,
+      "lika": 134,
       "likhet": 1,
       "innehaller": 33
     }
@@ -33,7 +33,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -46,33 +46,33 @@
       "sammanslagna": 79,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 77,
+      "antal": 75,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.013,
-      "sammanslagna": 12,
+      "sammanslagna": 10,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 250,
-      "utanKlockslag": 0.034,
+      "antal": 245,
+      "utanKlockslag": 0.031,
       "ovrigt": 0.004,
-      "familjUtanAlder": 0.012,
-      "utanOmrade": 0.028,
-      "sammanslagna": 13,
+      "familjUtanAlder": 0.013,
+      "utanOmrade": 0.029,
+      "sammanslagna": 11,
       "pagar14": 5,
       "borttagnaKurser": 11,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -82,54 +82,54 @@
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 18,
+      "sammanslagna": 17,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
+      "antal": 63,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 63,
+      "sammanslagna": 60,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "c": {
       "namn": "UKK",
-      "antal": 69,
+      "antal": 67,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 122,
+      "sammanslagna": 115,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 16,
+      "antal": 15,
       "utanKlockslag": 0,
-      "ovrigt": 0.063,
-      "familjUtanAlder": 1,
+      "ovrigt": 0.067,
+      "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 14,
+      "antal": 13,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -137,7 +137,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,20 +150,20 @@
       "sammanslagna": 0,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 42,
+      "antal": 41,
       "utanKlockslag": 0,
-      "ovrigt": 0.071,
+      "ovrigt": 0.073,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -176,33 +176,33 @@
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 182,
-      "utanKlockslag": 0.059,
-      "ovrigt": 0.055,
-      "familjUtanAlder": 0.95,
-      "utanOmrade": 0.044,
-      "sammanslagna": 197,
+      "antal": 175,
+      "utanKlockslag": 0.061,
+      "ovrigt": 0.046,
+      "familjUtanAlder": 0.944,
+      "utanOmrade": 0.04,
+      "sammanslagna": 191,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 201,
+      "antal": 192,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.75,
-      "utanOmrade": 0.025,
-      "sammanslagna": 187,
+      "familjUtanAlder": 0.714,
+      "utanOmrade": 0.026,
+      "sammanslagna": 174,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 52,
+      "aiEvenemang": 50,
       "misstanktaDubbletter": 0
     }
   },
@@ -339,19 +339,6 @@
         "Berlin Alexanderplatz"
       ],
       "tillfallen": 1
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-09",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Jul med Cirkus Cirkör",
-        "Jul med Cirkus Cirkör: Årets mest oväntade julbord"
-      ]
     },
     {
       "regel": "festival",
@@ -698,34 +685,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund på portugisiska –Contação de histórias em português",
-        "Sagostund på portugisiska / Contação de histórias em português"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Sagostund på franska – Le temps d’une histoire en français",
-        "Sagostund på franska/ Le temps d’une histoire en français"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-15",
       "plats": "gottsundabib",
       "kallor": [
@@ -882,33 +841,6 @@
       ],
       "titlar": [
         "Klubb Uffe firar jul"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "West Of Eden – Celtic Christmas",
-        "West Of Eden – Celtic Christmas 2026"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Arvingarna – Klart det ska bli jul, igen!"
       ],
       "poang": 1
     },
@@ -1487,59 +1419,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-12",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Barnens Julvärld med Nassim Al Fakir",
-        "Barnens Julvärld med Nassim Al fakir"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-12",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Goder afton, mitt herrskap! 2026"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-12",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Emma & The Dusty Roses"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-12",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "The Last Waltz!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-13",
       "plats": "missionskyrkan",
       "kallor": [
@@ -1556,13 +1435,12 @@
       "dag": "2026-12-13",
       "plats": "ukk",
       "kallor": [
-        "c",
         "d",
         "t"
       ],
       "titlar": [
-        "West Of Eden – Celtic Christmas",
-        "West Of Eden – Celtic Christmas 2026"
+        "West Of Eden – Celtic Christmas 2026",
+        "West Of Eden – Celtic Christmas"
       ],
       "poang": 1
     },
@@ -1571,7 +1449,6 @@
       "dag": "2026-12-13",
       "plats": "ukk",
       "kallor": [
-        "c",
         "d",
         "t"
       ],
@@ -1632,19 +1509,6 @@
       ],
       "titlar": [
         "Julkonsert med Arméns musikkår"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-17",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "The Crown"
       ],
       "poang": 1
     },
@@ -1957,48 +1821,6 @@
       ],
       "titlar": [
         "Rockgala – Till förmån för Barncancerfonden"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-24",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-24",
-      "plats": "ukk",
-      "kallor": [
-        "r",
-        "c",
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Poste Restante 24/1",
-        "Poste Restante"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-24",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
       ],
       "poang": 1
     },
@@ -3138,7 +2960,7 @@
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
       "ok": false,
-      "varde": 2,
+      "varde": 0,
       "krav": "minst 5"
     },
     {
@@ -3152,7 +2974,7 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "8 av 8",
+      "varde": "3 av 3",
       "krav": "alla"
     },
     {
@@ -3173,7 +2995,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 24,
+      "varde": 26,
       "krav": "minst 10"
     },
     {
@@ -3187,7 +3009,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 34,
+      "varde": 33,
       "krav": "minst 5"
     },
     {
@@ -3208,21 +3030,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.9 %",
+      "varde": "1.7 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "3 %",
+      "varde": "2.9 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4 %",
+      "varde": "3.9 %",
       "krav": "under 5 %"
     }
   ]
