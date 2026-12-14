@@ -1,22 +1,22 @@
 {
-  "matt": "2026-12-13T19:05:20.989Z",
-  "idag": "2026-12-13",
+  "matt": "2026-12-14T20:51:50.165Z",
+  "idag": "2026-12-14",
   "totalt": {
-    "antal": 782,
+    "antal": 763,
     "utanKlockslag": 0.039,
-    "ovrigt": 0.017,
-    "familjUtanAlder": 0.125,
-    "utanOmrade": 0.029,
-    "sammanslagna": 272,
-    "pagar14": 19,
+    "ovrigt": 0.012,
+    "familjUtanAlder": 0.122,
+    "utanOmrade": 0.025,
+    "sammanslagna": 269,
+    "pagar14": 18,
     "borttagnaKurser": 16,
-    "aiEvenemang": 50,
+    "aiEvenemang": 47,
     "misstanktaDubbletter": 0,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
-      "serie-uttryckliga-datum": 1,
       "speltid-mot-tillfallen": 8,
-      "festival": 22,
+      "festival": 21,
       "lika": 134,
       "likhet": 1,
       "innehaller": 33
@@ -33,7 +33,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -46,33 +46,33 @@
       "sammanslagna": 79,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 75,
+      "antal": 72,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.013,
-      "sammanslagna": 10,
+      "utanOmrade": 0.014,
+      "sammanslagna": 9,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 245,
-      "utanKlockslag": 0.031,
+      "antal": 237,
+      "utanKlockslag": 0.027,
       "ovrigt": 0.004,
       "familjUtanAlder": 0.013,
-      "utanOmrade": 0.029,
-      "sammanslagna": 11,
-      "pagar14": 5,
+      "utanOmrade": 0.03,
+      "sammanslagna": 10,
+      "pagar14": 4,
       "borttagnaKurser": 11,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -82,10 +82,10 @@
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 17,
+      "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "l": {
@@ -95,10 +95,10 @@
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 60,
+      "sammanslagna": 59,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -108,10 +108,10 @@
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 115,
+      "sammanslagna": 118,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "e": {
@@ -124,7 +124,7 @@
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -137,7 +137,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,20 +150,20 @@
       "sammanslagna": 0,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 41,
+      "antal": 40,
       "utanKlockslag": 0,
-      "ovrigt": 0.073,
+      "ovrigt": 0.075,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -176,20 +176,20 @@
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 175,
-      "utanKlockslag": 0.061,
-      "ovrigt": 0.046,
-      "familjUtanAlder": 0.944,
-      "utanOmrade": 0.04,
-      "sammanslagna": 191,
+      "antal": 166,
+      "utanKlockslag": 0.063,
+      "ovrigt": 0.024,
+      "familjUtanAlder": 0.938,
+      "utanOmrade": 0.018,
+      "sammanslagna": 188,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     },
     "t": {
@@ -197,12 +197,12 @@
       "antal": 192,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.714,
+      "familjUtanAlder": 0.733,
       "utanOmrade": 0.026,
-      "sammanslagna": 174,
+      "sammanslagna": 175,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 50,
+      "aiEvenemang": 47,
       "misstanktaDubbletter": 0
     }
   },
@@ -220,20 +220,6 @@
         "Digital skattjakt med Musse & Helium",
         "Musse & Helium – digital skattjakt i Uppsala city"
       ]
-    },
-    {
-      "regel": "serie-uttryckliga-datum",
-      "dag": "2026-12-14",
-      "plats": "gottsundabib",
-      "kallor": [
-        "u",
-        "b",
-        "b"
-      ],
-      "titlar": [
-        "Spela schack"
-      ],
-      "serie": "kubik-spela-schack-ht26-gottsunda"
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -339,19 +325,6 @@
         "Berlin Alexanderplatz"
       ],
       "tillfallen": 1
-    },
-    {
-      "regel": "festival",
-      "dag": "2026-12-13",
-      "plats": "domkyrkan",
-      "kallor": [
-        "d",
-        "d"
-      ],
-      "titlar": [
-        "Luciakonsert i Uppsala domkyrka",
-        "Luciakonsert för yngre i Uppsala domkyrka"
-      ]
     },
     {
       "regel": "festival",
@@ -654,6 +627,19 @@
       ],
       "titlar": [
         "Onsdagshäng"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2026-12-21",
+      "plats": "gottsundabib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Spela schack"
       ],
       "poang": 1
     },
@@ -1419,46 +1405,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "missionskyrkan",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Allsång i juletid"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "West Of Eden – Celtic Christmas 2026",
-        "West Of Eden – Celtic Christmas"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-13",
-      "plats": "ukk",
-      "kallor": [
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Arvingarna – Klart det ska bli jul, igen!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-15",
       "plats": "katalin",
       "kallor": [
@@ -1825,6 +1771,48 @@
       "poang": 1
     },
     {
+      "regel": "lika",
+      "dag": "2027-01-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-24",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Poste Restante 24/1",
+        "Poste Restante"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-01-28",
       "plats": "ukk",
@@ -2062,20 +2050,6 @@
       ],
       "titlar": [
         "Jailhouse Rock – en hyllning till Elvis Presley"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-02-09",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Caleb Caudle – Klubb Uffe",
-        "Caleb Caudle - Klubb Uffe"
       ],
       "poang": 1
     },
@@ -2960,7 +2934,7 @@
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
       "ok": false,
-      "varde": 0,
+      "varde": 3,
       "krav": "minst 5"
     },
     {
@@ -2974,7 +2948,7 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "3 av 3",
+      "varde": "11 av 11",
       "krav": "alla"
     },
     {
@@ -3009,7 +2983,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 33,
+      "varde": 29,
       "krav": "minst 5"
     },
     {
@@ -3030,14 +3004,14 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.7 %",
+      "varde": "1.2 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.9 %",
+      "varde": "2.5 %",
       "krav": "under 2 %"
     },
     {

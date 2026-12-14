@@ -1268,6 +1268,18 @@
    "hash": "2703e0b2c757",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "billetto-2113409": {
+   "hash": "5f418d5351b2",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "aktivitet"
+  },
+  "ukk-49259": {
+   "hash": "0a9a9efad7ae",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "musik"
   }
  },
  "promptversion": 1
