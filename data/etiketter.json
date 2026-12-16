@@ -804,7 +804,7 @@
    "promptversion": 1
   },
   "du-retro-antikmassa-2027-02": {
-   "hash": "2154a8f7afe7",
+   "hash": "3230985044e2",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "ovrigt"
@@ -1280,6 +1280,11 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "musik"
+  },
+  "bror-hjorths-hus-20798": {
+   "hash": "ecae4ffc361b",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

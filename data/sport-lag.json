@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-14T20:50:51.859Z",
+  "uppdaterad": "2026-12-16T00:22:29.803Z",
   "antalMatcherIUppsala": 25,
   "lag": [
     {
@@ -39,7 +39,7 @@
       "niva": 2,
       "liga": "HockeyAllsvenskan",
       "antal": 10,
-      "hemmamatcher30": 3,
+      "hemmamatcher30": 4,
       "iSasong": true
     },
     {
@@ -59,7 +59,7 @@
       "niva": 1,
       "liga": "SSL dam",
       "antal": 8,
-      "hemmamatcher30": 2,
+      "hemmamatcher30": 3,
       "iSasong": true
     },
     {

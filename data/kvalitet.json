@@ -1,23 +1,23 @@
 {
-  "matt": "2026-12-14T20:51:50.165Z",
-  "idag": "2026-12-14",
+  "matt": "2026-12-16T00:23:34.590Z",
+  "idag": "2026-12-16",
   "totalt": {
-    "antal": 763,
-    "utanKlockslag": 0.039,
-    "ovrigt": 0.012,
-    "familjUtanAlder": 0.122,
-    "utanOmrade": 0.025,
-    "sammanslagna": 269,
+    "antal": 824,
+    "utanKlockslag": 0.032,
+    "ovrigt": 0.011,
+    "familjUtanAlder": 0.099,
+    "utanOmrade": 0.021,
+    "sammanslagna": 270,
     "pagar14": 18,
-    "borttagnaKurser": 16,
-    "aiEvenemang": 47,
+    "borttagnaKurser": 14,
+    "aiEvenemang": 44,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "speltid-mot-tillfallen": 8,
       "festival": 21,
-      "lika": 134,
+      "lika": 132,
       "likhet": 1,
       "innehaller": 33
     }
@@ -33,46 +33,46 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 102,
+      "antal": 105,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 79,
+      "sammanslagna": 82,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 72,
+      "antal": 59,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.014,
-      "sammanslagna": 9,
+      "utanOmrade": 0.017,
+      "sammanslagna": 8,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 237,
-      "utanKlockslag": 0.027,
-      "ovrigt": 0.004,
-      "familjUtanAlder": 0.013,
-      "utanOmrade": 0.03,
-      "sammanslagna": 10,
+      "antal": 307,
+      "utanKlockslag": 0.017,
+      "ovrigt": 0.003,
+      "familjUtanAlder": 0.01,
+      "utanOmrade": 0.023,
+      "sammanslagna": 9,
       "pagar14": 4,
-      "borttagnaKurser": 11,
-      "aiEvenemang": 47,
+      "borttagnaKurser": 9,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "r": {
@@ -85,20 +85,20 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 63,
+      "antal": 60,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 59,
+      "sammanslagna": 58,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -111,33 +111,33 @@
       "sammanslagna": 118,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 15,
+      "antal": 20,
       "utanKlockslag": 0,
-      "ovrigt": 0.067,
+      "ovrigt": 0.05,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 13,
+      "antal": 14,
       "utanKlockslag": 0,
       "ovrigt": 0,
-      "familjUtanAlder": 0,
+      "familjUtanAlder": 1,
       "utanOmrade": 0,
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,7 +150,7 @@
       "sammanslagna": 0,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -163,33 +163,33 @@
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "o": {
       "namn": "Billetto",
-      "antal": 2,
+      "antal": 1,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 1,
+      "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
       "antal": 166,
-      "utanKlockslag": 0.063,
+      "utanKlockslag": 0.049,
       "ovrigt": 0.024,
-      "familjUtanAlder": 0.938,
-      "utanOmrade": 0.018,
-      "sammanslagna": 188,
+      "familjUtanAlder": 0.933,
+      "utanOmrade": 0.012,
+      "sammanslagna": 191,
       "pagar14": 14,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "t": {
@@ -198,11 +198,11 @@
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.733,
-      "utanOmrade": 0.026,
+      "utanOmrade": 0.021,
       "sammanslagna": 175,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 47,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     }
   },
@@ -271,7 +271,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 20
+      "tillfallen": 19
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -311,7 +311,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 9
+      "tillfallen": 11
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -324,7 +324,7 @@
       "titlar": [
         "Berlin Alexanderplatz"
       ],
-      "tillfallen": 1
+      "tillfallen": 3
     },
     {
       "regel": "festival",
@@ -335,7 +335,7 @@
         "f"
       ],
       "titlar": [
-        "Retro- & Antikmässa 2026",
+        "Retro- & Antikmässa 2027",
         "Retro- & antikmässa i Uppsala"
       ]
     },
@@ -349,7 +349,7 @@
         "f"
       ],
       "titlar": [
-        "Retro- & Antikmässa 2026",
+        "Retro- & Antikmässa 2027",
         "Retro- & antikmässa i Uppsala"
       ]
     },
@@ -671,33 +671,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-15",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Barnrytmik 3–5-åringar",
-        "Barnrytmik 3-5 åringar"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-15",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Bokklubb 10–13 år"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-17",
       "plats": "gottsundabib",
       "kallor": [
@@ -735,6 +708,20 @@
         "Sångstund på engelska/ Song time in English for kids 0-6 years"
       ],
       "poang": 0.9
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-09",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Schacklördag",
+        "Schacklördag på Stadsbiblioteket"
+      ],
+      "poang": 1
     },
     {
       "regel": "lika",
@@ -816,19 +803,6 @@
         "Bästa Byström – Uppsala Kammarorkester"
       ],
       "poang": 0.5
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-15",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "o"
-      ],
-      "titlar": [
-        "Klubb Uffe firar jul"
-      ],
-      "poang": 1
     },
     {
       "regel": "lika",
@@ -1400,20 +1374,6 @@
       ],
       "titlar": [
         "Hör här! (Försöker göra livepodd)"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-15",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Valter Nilsson – Extrakonsert",
-        "Valter Nilsson - Extrakonsert"
       ],
       "poang": 1
     },
@@ -2035,8 +1995,7 @@
         "t"
       ],
       "titlar": [
-        "David Ramirez – Klubb Uffe",
-        "David Ramirez - Klubb Uffe"
+        "Jailhouse Rock – en hyllning till Elvis Presley"
       ],
       "poang": 1
     },
@@ -2049,7 +2008,8 @@
         "t"
       ],
       "titlar": [
-        "Jailhouse Rock – en hyllning till Elvis Presley"
+        "David Ramirez – Klubb Uffe",
+        "David Ramirez - Klubb Uffe"
       ],
       "poang": 1
     },
@@ -2357,6 +2317,20 @@
       ],
       "titlar": [
         "Tingsek"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-26",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Caleb Caudle – Klubb Uffe",
+        "Caleb Caudle - Klubb Uffe"
       ],
       "poang": 1
     },
@@ -2969,21 +2943,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 26,
+      "varde": 27,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
-      "ok": true,
-      "varde": 11,
+      "ok": false,
+      "varde": 8,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 29,
+      "varde": 19,
       "krav": "minst 5"
     },
     {
@@ -3004,21 +2978,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.2 %",
+      "varde": "1.1 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.5 %",
+      "varde": "2.1 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3.9 %",
+      "varde": "3.2 %",
       "krav": "under 5 %"
     }
   ]
