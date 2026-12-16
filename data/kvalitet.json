@@ -1,16 +1,16 @@
 {
-  "matt": "2026-12-16T00:23:34.590Z",
+  "matt": "2026-12-16T15:25:30.088Z",
   "idag": "2026-12-16",
   "totalt": {
-    "antal": 824,
-    "utanKlockslag": 0.032,
+    "antal": 842,
+    "utanKlockslag": 0.031,
     "ovrigt": 0.011,
-    "familjUtanAlder": 0.099,
-    "utanOmrade": 0.021,
+    "familjUtanAlder": 0.093,
+    "utanOmrade": 0.02,
     "sammanslagna": 270,
-    "pagar14": 18,
-    "borttagnaKurser": 14,
-    "aiEvenemang": 44,
+    "pagar14": 17,
+    "borttagnaKurser": 12,
+    "aiEvenemang": 46,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
@@ -33,7 +33,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -46,38 +46,38 @@
       "sammanslagna": 82,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 59,
+      "antal": 78,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.017,
+      "utanOmrade": 0.013,
       "sammanslagna": 8,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 307,
+      "antal": 306,
       "utanKlockslag": 0.017,
       "ovrigt": 0.003,
       "familjUtanAlder": 0.01,
       "utanOmrade": 0.023,
       "sammanslagna": 9,
-      "pagar14": 4,
-      "borttagnaKurser": 9,
-      "aiEvenemang": 44,
+      "pagar14": 3,
+      "borttagnaKurser": 7,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "r": {
       "namn": "Musik i Uppland",
-      "antal": 10,
+      "antal": 9,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -85,7 +85,7 @@
       "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "l": {
@@ -98,7 +98,7 @@
       "sammanslagna": 58,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -111,20 +111,20 @@
       "sammanslagna": 118,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 20,
+      "antal": 19,
       "utanKlockslag": 0,
-      "ovrigt": 0.05,
+      "ovrigt": 0.053,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 1,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -137,7 +137,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,7 +150,7 @@
       "sammanslagna": 0,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -163,7 +163,7 @@
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -176,7 +176,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "d": {
@@ -187,14 +187,14 @@
       "familjUtanAlder": 0.933,
       "utanOmrade": 0.012,
       "sammanslagna": 191,
-      "pagar14": 14,
+      "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 192,
+      "antal": 194,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.733,
@@ -202,7 +202,7 @@
       "sammanslagna": 175,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     }
   },
@@ -645,7 +645,7 @@
     },
     {
       "regel": "lika",
-      "dag": "2027-01-19",
+      "dag": "2027-01-12",
       "plats": "stadsbib",
       "kallor": [
         "b",
@@ -2950,7 +2950,7 @@
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": false,
-      "varde": 8,
+      "varde": 4,
       "krav": "minst 10"
     },
     {
@@ -2985,14 +2985,14 @@
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.1 %",
+      "varde": "2 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "3.2 %",
+      "varde": "3.1 %",
       "krav": "under 5 %"
     }
   ]

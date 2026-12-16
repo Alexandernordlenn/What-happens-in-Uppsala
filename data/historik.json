@@ -121,13 +121,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 119
+        "antal": 120
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 119,
+      "antal": 120,
       "status": "ok"
     }
   },
@@ -187,13 +187,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 276
+        "antal": 278
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 276,
+      "antal": 278,
       "status": "ok"
     }
   },
@@ -319,13 +319,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 182
+        "antal": 179
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 182,
+      "antal": 179,
       "status": "ok"
     }
   },
@@ -382,17 +382,13 @@
       {
         "datum": "2026-12-11",
         "antal": 25
-      },
-      {
-        "datum": "2026-12-16",
-        "antal": 25
       }
     ],
-    "dagarBehallen": 0,
+    "dagarBehallen": 1,
     "senaste": {
       "datum": "2026-12-16",
       "antal": 25,
-      "status": "lagt"
+      "status": "behallen"
     }
   },
   "bibliotek": {
@@ -451,13 +447,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 79
+        "antal": 99
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 79,
+      "antal": 99,
       "status": "ok"
     }
   },
@@ -517,13 +513,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 77
+        "antal": 78
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 77,
+      "antal": 78,
       "status": "ok"
     }
   },
@@ -583,13 +579,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 20
+        "antal": 19
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 20,
+      "antal": 19,
       "status": "ok"
     }
   },
@@ -781,13 +777,13 @@
       },
       {
         "datum": "2026-12-16",
-        "antal": 14
+        "antal": 13
       }
     ],
     "dagarBehallen": 0,
     "senaste": {
       "datum": "2026-12-16",
-      "antal": 14,
+      "antal": 13,
       "status": "ok"
     }
   },

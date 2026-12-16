@@ -1285,6 +1285,24 @@
    "hash": "ecae4ffc361b",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "kubik-digital-skattjakt-med-musse-helium-1": {
+   "hash": "559749a7cb41",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "period"
+  },
+  "tickster-gfz6g1maykjy9an": {
+   "hash": "8e406498dfe7",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "sport"
+  },
+  "tickster-n3nf7edrpejy907": {
+   "hash": "438d72d7e528",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "sport"
   }
  },
  "promptversion": 1
