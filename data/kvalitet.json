@@ -1,25 +1,25 @@
 {
-  "matt": "2026-12-16T15:25:30.088Z",
-  "idag": "2026-12-16",
+  "matt": "2026-12-17T11:00:42.105Z",
+  "idag": "2026-12-17",
   "totalt": {
-    "antal": 842,
+    "antal": 850,
     "utanKlockslag": 0.031,
     "ovrigt": 0.011,
-    "familjUtanAlder": 0.093,
+    "familjUtanAlder": 0.092,
     "utanOmrade": 0.02,
-    "sammanslagna": 270,
+    "sammanslagna": 275,
     "pagar14": 17,
-    "borttagnaKurser": 12,
+    "borttagnaKurser": 9,
     "aiEvenemang": 46,
     "misstanktaDubbletter": 0,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
-      "speltid-mot-tillfallen": 8,
+      "speltid-mot-tillfallen": 9,
       "festival": 21,
-      "lika": 132,
+      "lika": 134,
       "likhet": 1,
-      "innehaller": 33
+      "innehaller": 34
     }
   },
   "perKalla": {
@@ -38,12 +38,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 105,
+      "antal": 107,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 82,
+      "sammanslagna": 84,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -51,12 +51,12 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 78,
+      "antal": 71,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.013,
-      "sammanslagna": 8,
+      "utanOmrade": 0.014,
+      "sammanslagna": 9,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -64,20 +64,20 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 306,
+      "antal": 315,
       "utanKlockslag": 0.017,
       "ovrigt": 0.003,
-      "familjUtanAlder": 0.01,
-      "utanOmrade": 0.023,
-      "sammanslagna": 9,
+      "familjUtanAlder": 0.006,
+      "utanOmrade": 0.022,
+      "sammanslagna": 10,
       "pagar14": 3,
-      "borttagnaKurser": 7,
+      "borttagnaKurser": 4,
       "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "r": {
       "namn": "Musik i Uppland",
-      "antal": 9,
+      "antal": 10,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -90,12 +90,12 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 60,
+      "antal": 59,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 58,
+      "sammanslagna": 57,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -103,12 +103,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 67,
+      "antal": 70,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 118,
+      "sammanslagna": 121,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -129,7 +129,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 14,
+      "antal": 15,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -168,7 +168,7 @@
     },
     "o": {
       "namn": "Billetto",
-      "antal": 1,
+      "antal": 2,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -181,12 +181,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 166,
-      "utanKlockslag": 0.049,
+      "antal": 168,
+      "utanKlockslag": 0.048,
       "ovrigt": 0.024,
-      "familjUtanAlder": 0.933,
+      "familjUtanAlder": 0.938,
       "utanOmrade": 0.012,
-      "sammanslagna": 191,
+      "sammanslagna": 195,
       "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -194,12 +194,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 194,
+      "antal": 196,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.733,
-      "utanOmrade": 0.021,
-      "sammanslagna": 175,
+      "utanOmrade": 0.02,
+      "sammanslagna": 177,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -271,7 +271,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 19
+      "tillfallen": 18
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -298,7 +298,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 17
+      "tillfallen": 18
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -311,7 +311,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 11
+      "tillfallen": 12
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -325,6 +325,19 @@
         "Berlin Alexanderplatz"
       ],
       "tillfallen": 3
+    },
+    {
+      "regel": "speltid-mot-tillfallen",
+      "dag": "2027-04-16",
+      "plats": "stadsteatern",
+      "kallor": [
+        "d",
+        "s"
+      ],
+      "titlar": [
+        "Stäppvalpen"
+      ],
+      "tillfallen": 1
     },
     {
       "regel": "festival",
@@ -619,19 +632,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-16",
-      "plats": "stadsbib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Onsdagshäng"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2026-12-21",
       "plats": "gottsundabib",
       "kallor": [
@@ -720,6 +720,32 @@
       "titlar": [
         "Schacklördag",
         "Schacklördag på Stadsbiblioteket"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-22",
+      "plats": "balingebib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Kemi är KUL!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "balingebib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Programmera i Minecraft"
       ],
       "poang": 1
     },
@@ -1379,28 +1405,14 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-16",
-      "plats": "katalin",
+      "dag": "2027-04-16",
+      "plats": "ukk",
       "kallor": [
-        "l",
-        "t"
+        "c",
+        "d"
       ],
       "titlar": [
-        "Valter Nilsson"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-16",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "ANDY & ANNIE! – JAZZ COMIC PHILOSOPHY",
-        "ANDY & ANNIE!  – JAZZ COMIC PHILOSOPHY"
+        "Fullt Özz!"
       ],
       "poang": 1
     },
@@ -2901,6 +2913,47 @@
         "Dear Dolly"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-16",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Fullt Özz!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-16",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "HFMC Hasse Fröberg Musical Companion – Avskedskonsert",
+        "HFMC - Avskedskonsert"
+      ],
+      "poang": 0.33
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-16",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Fullt Özz!"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -2943,21 +2996,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 27,
+      "varde": 23,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": false,
-      "varde": 4,
+      "varde": 1,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 19,
+      "varde": 15,
       "krav": "minst 5"
     },
     {

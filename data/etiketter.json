@@ -1303,6 +1303,21 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "sport"
+  },
+  "tickster-ev4ah7rjnkba97u": {
+   "hash": "20e683ce5fb6",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-lbnzjzf05fynehd": {
+   "hash": "67859bb35bcb",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-wb3bmrh0tv01bda": {
+   "hash": "e0e50cf3c882",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1
