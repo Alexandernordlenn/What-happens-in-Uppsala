@@ -1318,6 +1318,28 @@
    "hash": "e0e50cf3c882",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "du-oppen-konstverkstad-pa-uppsala-konstmuseum": {
+   "hash": "94ab87b56ac9",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "biotopia-2794": {
+   "hash": "1bd7bf7f73d7",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "utstallning"
+  },
+  "biotopia-2798": {
+   "hash": "94b8ae254572",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "aterkommande",
+   "serie": {
+    "dagar": [
+     "to"
+    ]
+   }
   }
  },
  "promptversion": 1
