@@ -1,32 +1,32 @@
 {
-  "matt": "2026-12-18T10:34:28.080Z",
-  "idag": "2026-12-18",
+  "matt": "2026-12-19T10:06:18.681Z",
+  "idag": "2026-12-19",
   "totalt": {
-    "antal": 893,
-    "utanKlockslag": 0.045,
-    "ovrigt": 0.01,
-    "familjUtanAlder": 0.078,
-    "utanOmrade": 0.019,
-    "sammanslagna": 279,
+    "antal": 902,
+    "utanKlockslag": 0.049,
+    "ovrigt": 0.011,
+    "familjUtanAlder": 0.084,
+    "utanOmrade": 0.021,
+    "sammanslagna": 286,
     "pagar14": 16,
     "borttagnaKurser": 9,
-    "aiEvenemang": 48,
+    "aiEvenemang": 49,
     "misstanktaDubbletter": 3,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
-      "langvariga": 1,
+      "langvariga": 2,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 9,
-      "festival": 22,
-      "lika": 136,
+      "festival": 23,
+      "lika": 142,
       "likhet": 1,
-      "innehaller": 34
+      "innehaller": 33
     }
   },
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 25,
+      "antal": 24,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -34,7 +34,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "s": {
@@ -47,59 +47,59 @@
       "sammanslagna": 85,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 72,
+      "antal": 69,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.014,
-      "sammanslagna": 13,
+      "sammanslagna": 11,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "u": {
       "namn": "Kubik",
-      "antal": 345,
-      "utanKlockslag": 0.015,
-      "ovrigt": 0.003,
+      "antal": 336,
+      "utanKlockslag": 0.016,
+      "ovrigt": 0,
       "familjUtanAlder": 0.003,
-      "utanOmrade": 0.02,
-      "sammanslagna": 14,
+      "utanOmrade": 0.021,
+      "sammanslagna": 12,
       "pagar14": 3,
       "borttagnaKurser": 4,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 3
     },
     "r": {
       "namn": "Musik i Uppland",
-      "antal": 10,
+      "antal": 11,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 18,
+      "sammanslagna": 21,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
+      "antal": 57,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 57,
+      "sammanslagna": 56,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "c": {
@@ -109,28 +109,28 @@
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 120,
+      "sammanslagna": 130,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 19,
+      "antal": 18,
       "utanKlockslag": 0,
-      "ovrigt": 0.053,
+      "ovrigt": 0.056,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 1,
+      "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 16,
+      "antal": 28,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -138,7 +138,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -148,10 +148,10 @@
       "ovrigt": 0,
       "familjUtanAlder": 0.133,
       "utanOmrade": 0.094,
-      "sammanslagna": 0,
+      "sammanslagna": 1,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -164,7 +164,7 @@
       "sammanslagna": 2,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -177,33 +177,33 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 168,
-      "utanKlockslag": 0.048,
-      "ovrigt": 0.024,
-      "familjUtanAlder": 0.933,
-      "utanOmrade": 0.012,
-      "sammanslagna": 194,
-      "pagar14": 12,
+      "antal": 189,
+      "utanKlockslag": 0.068,
+      "ovrigt": 0.032,
+      "familjUtanAlder": 0.947,
+      "utanOmrade": 0.021,
+      "sammanslagna": 212,
+      "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 196,
+      "antal": 194,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.677,
-      "utanOmrade": 0.02,
-      "sammanslagna": 176,
+      "utanOmrade": 0.021,
+      "sammanslagna": 184,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 49,
       "misstanktaDubbletter": 0
     }
   },
@@ -257,6 +257,19 @@
       "titlar": [
         "Digital skattjakt med Musse & Helium",
         "Musse & Helium – digital skattjakt i Uppsala city"
+      ]
+    },
+    {
+      "regel": "langvariga",
+      "dag": "2026-11-28",
+      "plats": "biotopia",
+      "kallor": [
+        "n",
+        "d"
+      ],
+      "titlar": [
+        "Våra stora rovdjur",
+        "Våra stora rovdjur på Biotopia"
       ]
     },
     {
@@ -706,6 +719,19 @@
     },
     {
       "regel": "festival",
+      "dag": "2027-01-22",
+      "plats": "ukk",
+      "kallor": [
+        "t",
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Eden Rock Festival – Winter Edition 2027"
+      ]
+    },
+    {
+      "regel": "festival",
       "dag": "2027-01-30",
       "plats": "ukk",
       "kallor": [
@@ -739,32 +765,6 @@
       ],
       "titlar": [
         "Ung bokcirkel tisdagar"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-18",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Hörlurar på!"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-18",
-      "plats": "savjabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Juliga småsånger"
       ],
       "poang": 1
     },
@@ -959,6 +959,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-04-18",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c"
+      ],
+      "titlar": [
+        "Poste Restante 18/4"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2026-12-19",
       "plats": "ukk",
       "kallor": [
@@ -1097,6 +1110,19 @@
       "poang": 1
     },
     {
+      "regel": "lika",
+      "dag": "2027-02-03",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Robert Gustafsson & Niklas Källner – Dialekter, typer och lite dårskap"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-02-04",
       "plats": "ukk",
@@ -1179,6 +1205,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-12",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Henning Ullén trio & Eskil Roos trio – Jazzhörnan"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-13",
       "plats": "ukk",
       "kallor": [
@@ -1187,6 +1226,19 @@
       ],
       "titlar": [
         "Kim Wilde – The Singles Tour 2027"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-14",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Singelafton – Klassisk musik live"
       ],
       "poang": 1
     },
@@ -1204,6 +1256,19 @@
         "Korngolds violinkonsert – Uppsala Kammarorkester"
       ],
       "poang": 0.5
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-19",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Lunchkonsert – Lise & Gertrud"
+      ],
+      "poang": 1
     },
     {
       "regel": "lika",
@@ -1342,6 +1407,19 @@
       "poang": 1
     },
     {
+      "regel": "lika",
+      "dag": "2027-03-02",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Den lille prinsen på is"
+      ],
+      "poang": 1
+    },
+    {
       "regel": "innehaller",
       "dag": "2027-03-05",
       "plats": "ukk",
@@ -1466,6 +1544,19 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-04-03",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "d"
+      ],
+      "titlar": [
+        "Hästpojken"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-04-04",
       "plats": "ukk",
       "kallor": [
@@ -1532,57 +1623,18 @@
     },
     {
       "regel": "innehaller",
-      "dag": "2026-12-18",
+      "dag": "2027-04-18",
       "plats": "ukk",
       "kallor": [
+        "r",
         "c",
-        "t"
+        "d"
       ],
       "titlar": [
-        "Lunchkonsert – Frank Sinatra – Livet och musiken – Julspecial",
-        "Lunchkonsert – Livet och musiken Julspecial"
+        "Poste Restante 18/4",
+        "Poste Restante"
       ],
-      "poang": 0.67
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-18",
-      "plats": "missionskyrkan",
-      "kallor": [
-        "e",
-        "t"
-      ],
-      "titlar": [
-        "Konsert En stilla jul Anders Ekborg",
-        "Anders Ekborg - En Stilla Jul"
-      ],
-      "poang": 0.8
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-18",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Junior Brielle"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-18",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "THILINI GULDBRAND OCH BLUEBELL"
-      ],
-      "poang": 1
+      "poang": 0.5
     },
     {
       "regel": "lika",
@@ -1990,6 +2042,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -2159,6 +2212,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -2177,6 +2231,20 @@
       ],
       "titlar": [
         "Kim Wilde – The Singles Tour 2027"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-14",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Singelafton – Klassisk musik live"
       ],
       "poang": 1
     },
@@ -2228,6 +2296,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -2522,6 +2591,7 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "d",
         "t"
       ],
       "titlar": [
@@ -2868,6 +2938,7 @@
       "plats": "katalin",
       "kallor": [
         "l",
+        "d",
         "t"
       ],
       "titlar": [
@@ -3003,6 +3074,19 @@
     {
       "regel": "lika",
       "dag": "2027-04-11",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Best of Lennie Norman Standup"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-11",
       "plats": "katalin",
       "kallor": [
         "l",
@@ -3066,6 +3150,22 @@
         "Steget"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-18",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Poste Restante 18/4",
+        "Poste Restante"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3073,7 +3173,7 @@
       "person": "Lisa",
       "namn": "Helgen, 0–4 år: evenemang med känd ålder",
       "ok": false,
-      "varde": 3,
+      "varde": 2,
       "krav": "minst 5"
     },
     {
@@ -3108,21 +3208,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": true,
-      "varde": 19,
+      "varde": 17,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": false,
-      "varde": 1,
+      "varde": 0,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 13,
+      "varde": 11,
       "krav": "minst 5"
     },
     {
@@ -3143,21 +3243,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1 %",
+      "varde": "1.1 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
-      "ok": true,
-      "varde": "1.9 %",
+      "ok": false,
+      "varde": "2.1 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.5 %",
+      "varde": "4.9 %",
       "krav": "under 5 %"
     }
   ]

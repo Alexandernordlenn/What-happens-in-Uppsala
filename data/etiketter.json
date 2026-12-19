@@ -1340,6 +1340,72 @@
      "to"
     ]
    }
+  },
+  "du-vara-stora-rovdjur-pa-biotopia": {
+   "hash": "e957c539e365",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-vinterbada-pa-skarholmen": {
+   "hash": "048b4959f135",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-vinterbada-pa-skarholmen-2": {
+   "hash": "ea358e3cb8cd",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-sportlov-pa-gustavianum-bli-student-for-en-dag": {
+   "hash": "e4a998f74487",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-den-lille-prinsen-pa-is": {
+   "hash": "132e3ed3e65e",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-pasklov-pa-gustavianum-underliga-tecken-och-markliga-bokstaver": {
+   "hash": "8c5ed8584e2c",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-ev3r5vt7b3p0pkh": {
+   "hash": "b91c15aa8727",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "format": "enstaka"
+  },
+  "du-museinatten-2027": {
+   "hash": "6545ed7b3e62",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-dolly-style-pa-parksnackan-2027": {
+   "hash": "e0e1cf0cb6c5",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-pappa-kapsyl-pa-parksnackan-2027": {
+   "hash": "e76654142c49",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-arne-alligator-pa-parksnackan": {
+   "hash": "4f8a7357afe4",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-markoolio-pa-parksnackan": {
+   "hash": "2e8b281d4402",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-kaj-pa-parksnackan-2027": {
+   "hash": "d9b562d4c27b",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1
