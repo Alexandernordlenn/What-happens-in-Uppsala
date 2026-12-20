@@ -1,6 +1,6 @@
 {
-  "uppdaterad": "2026-12-19T10:04:38.353Z",
-  "antalMatcherIUppsala": 24,
+  "uppdaterad": "2026-12-20T10:08:21.121Z",
+  "antalMatcherIUppsala": 23,
   "lag": [
     {
       "lag": "IK Sirius",
@@ -58,8 +58,8 @@
       "kon": "dam",
       "niva": 1,
       "liga": "SSL dam",
-      "antal": 8,
-      "hemmamatcher30": 3,
+      "antal": 7,
+      "hemmamatcher30": 2,
       "iSasong": true
     },
     {
