@@ -1,14 +1,14 @@
 {
-  "matt": "2026-12-20T10:08:47.863Z",
-  "idag": "2026-12-20",
+  "matt": "2026-12-21T11:48:59.025Z",
+  "idag": "2026-12-21",
   "totalt": {
-    "antal": 882,
-    "utanKlockslag": 0.05,
+    "antal": 947,
+    "utanKlockslag": 0.046,
     "ovrigt": 0.01,
-    "familjUtanAlder": 0.072,
-    "utanOmrade": 0.022,
+    "familjUtanAlder": 0.067,
+    "utanOmrade": 0.02,
     "sammanslagna": 277,
-    "pagar14": 16,
+    "pagar14": 15,
     "borttagnaKurser": 9,
     "aiEvenemang": 48,
     "misstanktaDubbletter": 3,
@@ -17,8 +17,8 @@
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 23,
-      "lika": 136,
-      "innehaller": 33
+      "lika": 133,
+      "innehaller": 34
     }
   },
   "perKalla": {
@@ -37,12 +37,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 106,
+      "antal": 108,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 83,
+      "sammanslagna": 85,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -50,11 +50,11 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 68,
+      "antal": 140,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.015,
+      "utanOmrade": 0.007,
       "sammanslagna": 10,
       "pagar14": 0,
       "borttagnaKurser": 0,
@@ -63,7 +63,7 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 333,
+      "antal": 331,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
@@ -102,12 +102,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 67,
+      "antal": 68,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 125,
+      "sammanslagna": 123,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -115,9 +115,9 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 16,
+      "antal": 15,
       "utanKlockslag": 0,
-      "ovrigt": 0.063,
+      "ovrigt": 0.067,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 0,
@@ -128,7 +128,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 27,
+      "antal": 24,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -154,9 +154,9 @@
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 38,
+      "antal": 37,
       "utanKlockslag": 0,
-      "ovrigt": 0.079,
+      "ovrigt": 0.081,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 2,
@@ -180,25 +180,25 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 184,
-      "utanKlockslag": 0.07,
+      "antal": 182,
+      "utanKlockslag": 0.071,
       "ovrigt": 0.027,
       "familjUtanAlder": 0.938,
       "utanOmrade": 0.022,
       "sammanslagna": 208,
-      "pagar14": 13,
+      "pagar14": 12,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 187,
+      "antal": 186,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.63,
-      "utanOmrade": 0.021,
-      "sammanslagna": 178,
+      "utanOmrade": 0.022,
+      "sammanslagna": 176,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -357,7 +357,7 @@
         "Teater: Lotten von Kræmer",
         "Lotten von Kræmer"
       ],
-      "tillfallen": 21
+      "tillfallen": 22
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -370,7 +370,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 19
+      "tillfallen": 20
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -938,20 +938,6 @@
       ],
       "titlar": [
         "Poste Restante 18/4"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-20",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Banna Sona Band Christmas Edition",
-        "Banna Sona Band – Christmas Edition"
       ],
       "poang": 1
     },
@@ -1594,22 +1580,7 @@
       "poang": 0.5
     },
     {
-      "regel": "lika",
-      "dag": "2026-12-20",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Banna Sona Band Christmas Edition",
-        "Banna Sona Band – Christmas Edition"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2026-12-22",
       "plats": "katalin",
       "kallor": [
@@ -1617,10 +1588,10 @@
         "t"
       ],
       "titlar": [
-        "Sånger från Brottsregistret – Jazz möter brott",
+        "Sånger från Brottsregistret – Jazz möter brott/ Flyttad fram pga sjukdom till 27/4. Köpta biljetter gäller eller återköps via tickster",
         "Sånger från Brottsregistret - Jazz möter brott"
       ],
-      "poang": 1
+      "poang": 0.32
     },
     {
       "regel": "lika",
@@ -3077,14 +3048,14 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "3 av 3",
+      "varde": "2 av 2",
       "krav": "alla"
     },
     {
       "person": "Lisa",
       "namn": "Konst & museum, raden \"Pågår\": andel utställningar",
       "ok": true,
-      "varde": "100 % (12 av 12)",
+      "varde": "100 % (11 av 11)",
       "krav": "minst 80 %"
     },
     {
@@ -3097,8 +3068,8 @@
     {
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
-      "ok": true,
-      "varde": 11,
+      "ok": false,
+      "varde": 8,
       "krav": "minst 10"
     },
     {
@@ -3112,7 +3083,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 11,
+      "varde": 10,
       "krav": "minst 5"
     },
     {
@@ -3140,14 +3111,14 @@
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.2 %",
+      "varde": "2 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
-      "ok": false,
-      "varde": "5 %",
+      "ok": true,
+      "varde": "4.6 %",
       "krav": "under 5 %"
     }
   ]
