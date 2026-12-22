@@ -1406,6 +1406,77 @@
    "hash": "d9b562d4c27b",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
+  },
+  "biotopia-2805": {
+   "hash": "a75c39d03f1c",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-49609": {
+   "hash": "78317f84f68f",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-49607": {
+   "hash": "6bca36ccf2b5",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "musik-i-uppland-26619": {
+   "hash": "f1f7bdba88b1",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-49646": {
+   "hash": "f81847a704c7",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "musik-i-uppland-26681": {
+   "hash": "50d67e4d0004",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "musik-i-uppland-26683": {
+   "hash": "4e22d8b1a6a0",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-49686": {
+   "hash": "71f76911fcc7",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-49644": {
+   "hash": "0f0ccf8688fb",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-45470": {
+   "hash": "b4ab996d0ee2",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "ukk-45468": {
+   "hash": "d328ceed5487",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "fyrishov-6679": {
+   "hash": "a2c5cd76efaf",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "du-megaloppis-pa-fyrishov": {
+   "hash": "4bc4fbf3ae21",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-f094lzckf01rwxf": {
+   "hash": "1997080bdaf2",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
   }
  },
  "promptversion": 1

@@ -1,24 +1,25 @@
 {
-  "matt": "2026-12-21T11:48:59.025Z",
-  "idag": "2026-12-21",
+  "matt": "2026-12-22T11:36:54.164Z",
+  "idag": "2026-12-22",
   "totalt": {
-    "antal": 947,
-    "utanKlockslag": 0.046,
+    "antal": 960,
+    "utanKlockslag": 0.047,
     "ovrigt": 0.01,
-    "familjUtanAlder": 0.067,
+    "familjUtanAlder": 0.077,
     "utanOmrade": 0.02,
-    "sammanslagna": 277,
+    "sammanslagna": 296,
     "pagar14": 15,
     "borttagnaKurser": 9,
     "aiEvenemang": 48,
-    "misstanktaDubbletter": 3,
+    "misstanktaDubbletter": 4,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 2,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 23,
-      "lika": 133,
-      "innehaller": 34
+      "lika": 147,
+      "innehaller": 36
     }
   },
   "perKalla": {
@@ -37,12 +38,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 108,
+      "antal": 110,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 85,
+      "sammanslagna": 87,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -50,38 +51,38 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 140,
+      "antal": 147,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.007,
-      "sammanslagna": 10,
+      "sammanslagna": 18,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
-      "misstanktaDubbletter": 0
+      "misstanktaDubbletter": 2
     },
     "u": {
       "namn": "Kubik",
-      "antal": 331,
+      "antal": 336,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
       "utanOmrade": 0.021,
-      "sammanslagna": 11,
+      "sammanslagna": 20,
       "pagar14": 3,
       "borttagnaKurser": 4,
       "aiEvenemang": 48,
-      "misstanktaDubbletter": 3
+      "misstanktaDubbletter": 4
     },
     "r": {
       "namn": "Musik i Uppland",
-      "antal": 11,
+      "antal": 14,
       "utanKlockslag": 0,
       "ovrigt": 0,
-      "familjUtanAlder": 0,
+      "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 21,
+      "sammanslagna": 24,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -89,12 +90,12 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 56,
+      "antal": 59,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 55,
+      "sammanslagna": 56,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -102,12 +103,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 68,
+      "antal": 71,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 123,
+      "sammanslagna": 128,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -115,9 +116,9 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 15,
+      "antal": 13,
       "utanKlockslag": 0,
-      "ovrigt": 0.067,
+      "ovrigt": 0.077,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 0,
@@ -141,12 +142,12 @@
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 32,
-      "utanKlockslag": 0.862,
+      "antal": 33,
+      "utanKlockslag": 0.867,
       "ovrigt": 0,
-      "familjUtanAlder": 0.133,
-      "utanOmrade": 0.094,
-      "sammanslagna": 1,
+      "familjUtanAlder": 0.125,
+      "utanOmrade": 0.091,
+      "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -154,12 +155,12 @@
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 37,
+      "antal": 38,
       "utanKlockslag": 0,
-      "ovrigt": 0.081,
+      "ovrigt": 0.105,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
-      "sammanslagna": 2,
+      "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -180,12 +181,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 182,
-      "utanKlockslag": 0.071,
-      "ovrigt": 0.027,
+      "antal": 186,
+      "utanKlockslag": 0.069,
+      "ovrigt": 0.032,
       "familjUtanAlder": 0.938,
       "utanOmrade": 0.022,
-      "sammanslagna": 208,
+      "sammanslagna": 212,
       "pagar14": 12,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -193,12 +194,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 186,
+      "antal": 190,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.63,
-      "utanOmrade": 0.022,
-      "sammanslagna": 176,
+      "familjUtanAlder": 0.655,
+      "utanOmrade": 0.021,
+      "sammanslagna": 179,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -210,12 +211,24 @@
       "dag": "2027-02-25",
       "plats": "gottsundabib",
       "titlar": [
-        "Alkemistens verkstad",
-        "Alkemistens verkstad"
+        "Lajv: Alkemistens verkstad",
+        "Lajv: Alkemistens verkstad"
       ],
       "tider": [
         "14:00",
         "15:00"
+      ]
+    },
+    {
+      "dag": "2027-02-26",
+      "plats": "stadsbib",
+      "titlar": [
+        "Fredagsmys: Undersök fossil med Evolutionsmuseet!",
+        "Fredagsmys: Undersök fossil med Evolutionsmuseet!"
+      ],
+      "tider": [
+        "14:00",
+        "14:00"
       ]
     },
     {
@@ -263,10 +276,12 @@
       "plats": "biotopia",
       "kallor": [
         "n",
+        "n",
         "d"
       ],
       "titlar": [
         "Våra stora rovdjur",
+        "Jullov på Biotopia: Våra stora rovdjur",
         "Våra stora rovdjur på Biotopia"
       ]
     },
@@ -383,7 +398,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 12
+      "tillfallen": 13
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -396,7 +411,7 @@
       "titlar": [
         "Berlin Alexanderplatz"
       ],
-      "tillfallen": 3
+      "tillfallen": 4
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -729,19 +744,6 @@
     },
     {
       "regel": "lika",
-      "dag": "2026-12-21",
-      "plats": "gottsundabib",
-      "kallor": [
-        "b",
-        "u"
-      ],
-      "titlar": [
-        "Spela schack"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
       "dag": "2027-01-12",
       "plats": "stadsbib",
       "kallor": [
@@ -750,6 +752,19 @@
       ],
       "titlar": [
         "Ung bokcirkel tisdagar"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-07",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "De hungriga spelens fest"
       ],
       "poang": 1
     },
@@ -783,6 +798,19 @@
     {
       "regel": "lika",
       "dag": "2027-02-22",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "UFO-mysterier med Beppe Singer"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-22",
       "plats": "balingebib",
       "kallor": [
         "b",
@@ -794,7 +822,7 @@
       "poang": 1
     },
     {
-      "regel": "innehaller",
+      "regel": "lika",
       "dag": "2027-02-23",
       "plats": "storvretabib",
       "kallor": [
@@ -802,10 +830,48 @@
         "u"
       ],
       "titlar": [
-        "Alkemistens verkstad",
         "Lajv: Alkemistens verkstad"
       ],
-      "poang": 0.67
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-23",
+      "plats": "gottsundabib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Bland gravar, mumier och pyramider!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-23",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Träffa en parasitolog!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Lajv: Alkemistens verkstad"
+      ],
+      "poang": 1
     },
     {
       "regel": "lika",
@@ -832,6 +898,61 @@
         "Beppes experiment"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-25",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Högläsning: Sant eller falskt"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-02-25",
+      "plats": "gottsundabib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Lajv: Alkemistens verkstad",
+        "Alkemistens verkstad"
+      ],
+      "poang": 0.67
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-02-25",
+      "plats": "gottsundabib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Lajv: Alkemistens verkstad",
+        "Alkemistens verkstad"
+      ],
+      "poang": 0.67
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-02-26",
+      "plats": "stadsbib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Fredagsmys: Undersök fossil med Evolutionsmuseet!",
+        "Fredagsmys"
+      ],
+      "poang": 0.25
     },
     {
       "regel": "lika",
@@ -903,6 +1024,45 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-22",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c"
+      ],
+      "titlar": [
+        "Majas alfabetssånger"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c"
+      ],
+      "titlar": [
+        "Majas alfabetssånger"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c"
+      ],
+      "titlar": [
+        "Majas alfabetssånger"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-28",
       "plats": "ukk",
       "kallor": [
@@ -938,6 +1098,19 @@
       ],
       "titlar": [
         "Poste Restante 18/4"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2026-12-29",
+      "plats": "biotopia",
+      "kallor": [
+        "u",
+        "n"
+      ],
+      "titlar": [
+        "Anpassad aktivitet: Våra stora rovdjur"
       ],
       "poang": 1
     },
@@ -1433,6 +1606,20 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-03-21",
+      "plats": "fyrishov",
+      "kallor": [
+        "f",
+        "d"
+      ],
+      "titlar": [
+        "Megaloppis",
+        "Megaloppis på Fyrishov"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-03-24",
       "plats": "ukk",
       "kallor": [
@@ -1578,20 +1765,6 @@
         "Poste Restante"
       ],
       "poang": 0.5
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-22",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Sånger från Brottsregistret – Jazz möter brott/ Flyttad fram pga sjukdom till 27/4. Köpta biljetter gäller eller återköps via tickster",
-        "Sånger från Brottsregistret - Jazz möter brott"
-      ],
-      "poang": 0.32
     },
     {
       "regel": "lika",
@@ -1861,6 +2034,19 @@
       "plats": "ukk",
       "kallor": [
         "c",
+        "t"
+      ],
+      "titlar": [
+        "Musikal på en dag!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-30",
+      "plats": "ukk",
+      "kallor": [
+        "c",
         "d",
         "t"
       ],
@@ -1880,6 +2066,19 @@
       "titlar": [
         "Soul Pack – Motown & Beatles",
         "Soul Pack - Motown & Beatles"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-01-30",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Musikal på en dag!"
       ],
       "poang": 1
     },
@@ -2880,6 +3079,20 @@
       "poang": 1
     },
     {
+      "regel": "innehaller",
+      "dag": "2027-04-09",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Kalle Baah",
+        "Kalle Baah - Uppsala"
+      ],
+      "poang": 0.67
+    },
+    {
       "regel": "lika",
       "dag": "2027-04-10",
       "plats": "ukk",
@@ -3027,6 +3240,20 @@
         "Poste Restante"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-21",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Peter Nylander – Konsert & Jamsession",
+        "Peter Nylander - Konsert & Jamsession"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3069,7 +3296,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": false,
-      "varde": 8,
+      "varde": 6,
       "krav": "minst 10"
     },
     {
@@ -3097,7 +3324,7 @@
       "person": "Allmänt",
       "namn": "Misstänkta dubbletter",
       "ok": false,
-      "varde": 3,
+      "varde": 4,
       "krav": "0"
     },
     {
@@ -3110,7 +3337,7 @@
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
-      "ok": false,
+      "ok": true,
       "varde": "2 %",
       "krav": "under 2 %"
     },
@@ -3118,7 +3345,7 @@
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.6 %",
+      "varde": "4.7 %",
       "krav": "under 5 %"
     }
   ]
