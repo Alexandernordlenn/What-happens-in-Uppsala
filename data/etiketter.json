@@ -1428,7 +1428,7 @@
    "promptversion": 1
   },
   "ukk-49646": {
-   "hash": "f81847a704c7",
+   "hash": "bf7a4827a373",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
   },
@@ -1443,12 +1443,12 @@
    "promptversion": 1
   },
   "ukk-49686": {
-   "hash": "71f76911fcc7",
+   "hash": "ddf6c07bba14",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
   },
   "ukk-49644": {
-   "hash": "0f0ccf8688fb",
+   "hash": "96225367506f",
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1
   },
@@ -1477,6 +1477,26 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "ovrigt"
+  },
+  "du-universitetets-symboler": {
+   "hash": "58eaafb8cf0d",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-6p6huadnnt8xeug": {
+   "hash": "6cd08757515c",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-2bk4xt22d9kzla5": {
+   "hash": "0ab7b8324025",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
+  },
+  "tickster-e24be9fydm2xt5g": {
+   "hash": "631f5c3e9fe9",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1
   }
  },
  "promptversion": 1

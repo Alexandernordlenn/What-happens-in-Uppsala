@@ -1,13 +1,13 @@
 {
-  "matt": "2026-12-22T11:36:54.164Z",
-  "idag": "2026-12-22",
+  "matt": "2026-12-23T11:30:18.116Z",
+  "idag": "2026-12-23",
   "totalt": {
-    "antal": 960,
+    "antal": 972,
     "utanKlockslag": 0.047,
-    "ovrigt": 0.01,
+    "ovrigt": 0.011,
     "familjUtanAlder": 0.077,
-    "utanOmrade": 0.02,
-    "sammanslagna": 296,
+    "utanOmrade": 0.023,
+    "sammanslagna": 302,
     "pagar14": 15,
     "borttagnaKurser": 9,
     "aiEvenemang": 48,
@@ -18,8 +18,8 @@
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 23,
-      "lika": 147,
-      "innehaller": 36
+      "lika": 148,
+      "innehaller": 39
     }
   },
   "perKalla": {
@@ -38,12 +38,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 110,
+      "antal": 112,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 87,
+      "sammanslagna": 89,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -51,12 +51,12 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 147,
+      "antal": 153,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0.007,
-      "sammanslagna": 18,
+      "sammanslagna": 19,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -69,7 +69,7 @@
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
       "utanOmrade": 0.021,
-      "sammanslagna": 20,
+      "sammanslagna": 21,
       "pagar14": 3,
       "borttagnaKurser": 4,
       "aiEvenemang": 48,
@@ -82,7 +82,7 @@
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 24,
+      "sammanslagna": 27,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -90,7 +90,7 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
+      "antal": 58,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -108,7 +108,7 @@
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 128,
+      "sammanslagna": 131,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -142,11 +142,11 @@
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 33,
-      "utanKlockslag": 0.867,
+      "antal": 34,
+      "utanKlockslag": 0.871,
       "ovrigt": 0,
-      "familjUtanAlder": 0.125,
-      "utanOmrade": 0.091,
+      "familjUtanAlder": 0.118,
+      "utanOmrade": 0.118,
       "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
@@ -181,12 +181,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 186,
-      "utanKlockslag": 0.069,
-      "ovrigt": 0.032,
+      "antal": 190,
+      "utanKlockslag": 0.067,
+      "ovrigt": 0.037,
       "familjUtanAlder": 0.938,
-      "utanOmrade": 0.022,
-      "sammanslagna": 212,
+      "utanOmrade": 0.032,
+      "sammanslagna": 214,
       "pagar14": 12,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -194,12 +194,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 190,
+      "antal": 196,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.655,
-      "utanOmrade": 0.021,
-      "sammanslagna": 179,
+      "familjUtanAlder": 0.688,
+      "utanOmrade": 0.02,
+      "sammanslagna": 185,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 48,
@@ -372,7 +372,7 @@
         "Teater: Lotten von Kræmer",
         "Lotten von Kræmer"
       ],
-      "tillfallen": 22
+      "tillfallen": 23
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -385,7 +385,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 20
+      "tillfallen": 21
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -850,6 +850,19 @@
     {
       "regel": "lika",
       "dag": "2027-02-23",
+      "plats": "savjabib",
+      "kallor": [
+        "b",
+        "u"
+      ],
+      "titlar": [
+        "Fossilt bajs!"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-23",
       "plats": "stadsbib",
       "kallor": [
         "b",
@@ -1023,7 +1036,7 @@
       "poang": 0.5
     },
     {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2027-02-22",
       "plats": "ukk",
       "kallor": [
@@ -1031,12 +1044,13 @@
         "c"
       ],
       "titlar": [
-        "Majas alfabetssånger"
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
       ],
-      "poang": 1
+      "poang": 0.4
     },
     {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2027-02-24",
       "plats": "ukk",
       "kallor": [
@@ -1044,12 +1058,13 @@
         "c"
       ],
       "titlar": [
-        "Majas alfabetssånger"
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
       ],
-      "poang": 1
+      "poang": 0.4
     },
     {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2027-02-24",
       "plats": "ukk",
       "kallor": [
@@ -1057,9 +1072,10 @@
         "c"
       ],
       "titlar": [
-        "Majas alfabetssånger"
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
       ],
-      "poang": 1
+      "poang": 0.4
     },
     {
       "regel": "lika",
@@ -1455,7 +1471,7 @@
       "poang": 1
     },
     {
-      "regel": "innehaller",
+      "regel": "lika",
       "dag": "2027-02-25",
       "plats": "ukk",
       "kallor": [
@@ -1463,10 +1479,9 @@
         "d"
       ],
       "titlar": [
-        "Jesper Rönndahl och Marie Agerhäll",
         "Jesper Rönndahl och Marie Agerhäll – Detta ser man fram emot"
       ],
-      "poang": 0.44
+      "poang": 1
     },
     {
       "regel": "lika",
@@ -2491,6 +2506,51 @@
     },
     {
       "regel": "lika",
+      "dag": "2027-02-22",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-02-24",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Majas alfabetssånger",
+        "Majas alfabetssånger – Stockholms Gosskör och Linnékvintetten"
+      ],
+      "poang": 1
+    },
+    {
+      "regel": "lika",
       "dag": "2027-02-24",
       "plats": "ukk",
       "kallor": [
@@ -2533,7 +2593,7 @@
       "poang": 1
     },
     {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2027-02-25",
       "plats": "ukk",
       "kallor": [
@@ -2542,10 +2602,10 @@
         "t"
       ],
       "titlar": [
-        "Jesper Rönndahl och Marie Agerhäll",
-        "Jesper Rönndahl och Marie Agerhäll – Detta ser man fram emot"
+        "Jesper Rönndahl och Marie Agerhäll – Detta ser man fram emot",
+        "Jesper Rönndahl och Marie Agerhäll"
       ],
-      "poang": 1
+      "poang": 0.44
     },
     {
       "regel": "lika",
@@ -3296,7 +3356,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": false,
-      "varde": 6,
+      "varde": 5,
       "krav": "minst 10"
     },
     {
@@ -3310,7 +3370,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 10,
+      "varde": 9,
       "krav": "minst 5"
     },
     {
@@ -3331,14 +3391,14 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1 %",
+      "varde": "1.1 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
-      "ok": true,
-      "varde": "2 %",
+      "ok": false,
+      "varde": "2.3 %",
       "krav": "under 2 %"
     },
     {
