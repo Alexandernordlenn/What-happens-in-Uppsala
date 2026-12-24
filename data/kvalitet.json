@@ -1,20 +1,19 @@
 {
-  "matt": "2026-12-23T11:30:18.116Z",
-  "idag": "2026-12-23",
+  "matt": "2026-12-24T11:29:35.291Z",
+  "idag": "2026-12-24",
   "totalt": {
-    "antal": 972,
+    "antal": 975,
     "utanKlockslag": 0.047,
     "ovrigt": 0.011,
     "familjUtanAlder": 0.077,
     "utanOmrade": 0.023,
-    "sammanslagna": 302,
-    "pagar14": 15,
+    "sammanslagna": 303,
+    "pagar14": 13,
     "borttagnaKurser": 9,
-    "aiEvenemang": 48,
-    "misstanktaDubbletter": 4,
-    "aiTackning": 1,
+    "aiEvenemang": 44,
+    "misstanktaDubbletter": 5,
     "sammanslagningarPerRegel": {
-      "langvariga": 2,
+      "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 23,
@@ -33,20 +32,20 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 112,
+      "antal": 114,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 89,
+      "sammanslagna": 91,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "b": {
@@ -59,20 +58,20 @@
       "sammanslagna": 19,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 2
     },
     "u": {
       "namn": "Kubik",
-      "antal": 336,
+      "antal": 334,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
       "utanOmrade": 0.021,
-      "sammanslagna": 21,
-      "pagar14": 3,
+      "sammanslagna": 20,
+      "pagar14": 1,
       "borttagnaKurser": 4,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 4
     },
     "r": {
@@ -85,12 +84,12 @@
       "sammanslagna": 27,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 58,
+      "antal": 59,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -98,8 +97,8 @@
       "sammanslagna": 56,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
-      "misstanktaDubbletter": 0
+      "aiEvenemang": 44,
+      "misstanktaDubbletter": 1
     },
     "c": {
       "namn": "UKK",
@@ -111,7 +110,7 @@
       "sammanslagna": 131,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "e": {
@@ -124,7 +123,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "j": {
@@ -137,7 +136,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,7 +149,7 @@
       "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -163,7 +162,7 @@
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -176,25 +175,25 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
       "antal": 190,
-      "utanKlockslag": 0.067,
+      "utanKlockslag": 0.066,
       "ovrigt": 0.037,
-      "familjUtanAlder": 0.938,
+      "familjUtanAlder": 1,
       "utanOmrade": 0.032,
-      "sammanslagna": 214,
+      "sammanslagna": 215,
       "pagar14": 12,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
+      "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 196,
+      "antal": 199,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
       "familjUtanAlder": 0.688,
@@ -202,8 +201,8 @@
       "sammanslagna": 185,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 48,
-      "misstanktaDubbletter": 0
+      "aiEvenemang": 44,
+      "misstanktaDubbletter": 1
     }
   },
   "exempelDubbletter": [
@@ -254,22 +253,21 @@
         "16:30",
         "17:00"
       ]
+    },
+    {
+      "dag": "2027-04-23",
+      "plats": "katalin",
+      "titlar": [
+        "Horndal",
+        "Horndal"
+      ],
+      "tider": [
+        "20:00",
+        null
+      ]
     }
   ],
   "sammanslagningar": [
-    {
-      "regel": "langvariga",
-      "dag": "2026-11-27",
-      "plats": "uppsala",
-      "kallor": [
-        "u",
-        "d"
-      ],
-      "titlar": [
-        "Digital skattjakt med Musse & Helium",
-        "Musse & Helium – digital skattjakt i Uppsala city"
-      ]
-    },
     {
       "regel": "langvariga",
       "dag": "2026-11-28",
@@ -398,7 +396,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 13
+      "tillfallen": 14
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -411,7 +409,7 @@
       "titlar": [
         "Berlin Alexanderplatz"
       ],
-      "tillfallen": 4
+      "tillfallen": 5
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -3384,7 +3382,7 @@
       "person": "Allmänt",
       "namn": "Misstänkta dubbletter",
       "ok": false,
-      "varde": 4,
+      "varde": 5,
       "krav": "0"
     },
     {
