@@ -1,14 +1,14 @@
 {
-  "matt": "2026-12-24T11:29:35.291Z",
-  "idag": "2026-12-24",
+  "matt": "2026-12-25T11:32:05.761Z",
+  "idag": "2026-12-25",
   "totalt": {
-    "antal": 975,
-    "utanKlockslag": 0.047,
-    "ovrigt": 0.011,
+    "antal": 983,
+    "utanKlockslag": 0.048,
+    "ovrigt": 0.01,
     "familjUtanAlder": 0.077,
-    "utanOmrade": 0.023,
-    "sammanslagna": 303,
-    "pagar14": 13,
+    "utanOmrade": 0.022,
+    "sammanslagna": 309,
+    "pagar14": 14,
     "borttagnaKurser": 9,
     "aiEvenemang": 44,
     "misstanktaDubbletter": 5,
@@ -16,8 +16,8 @@
       "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
-      "festival": 23,
-      "lika": 148,
+      "festival": 25,
+      "lika": 150,
       "innehaller": 39
     }
   },
@@ -37,12 +37,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 114,
+      "antal": 116,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 91,
+      "sammanslagna": 93,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -50,11 +50,11 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 153,
+      "antal": 154,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
-      "utanOmrade": 0.007,
+      "utanOmrade": 0.006,
       "sammanslagna": 19,
       "pagar14": 0,
       "borttagnaKurser": 0,
@@ -63,7 +63,7 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 334,
+      "antal": 331,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
@@ -89,8 +89,8 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
-      "utanKlockslag": 0,
+      "antal": 60,
+      "utanKlockslag": 0.017,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
@@ -102,12 +102,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 71,
+      "antal": 74,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 131,
+      "sammanslagna": 135,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -115,9 +115,9 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 13,
+      "antal": 12,
       "utanKlockslag": 0,
-      "ovrigt": 0.077,
+      "ovrigt": 0,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 0,
@@ -180,25 +180,25 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 190,
-      "utanKlockslag": 0.066,
-      "ovrigt": 0.037,
+      "antal": 194,
+      "utanKlockslag": 0.065,
+      "ovrigt": 0.036,
       "familjUtanAlder": 1,
-      "utanOmrade": 0.032,
-      "sammanslagna": 215,
-      "pagar14": 12,
+      "utanOmrade": 0.031,
+      "sammanslagna": 221,
+      "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 199,
+      "antal": 206,
       "utanKlockslag": 0,
       "ovrigt": 0.005,
-      "familjUtanAlder": 0.688,
-      "utanOmrade": 0.02,
-      "sammanslagna": 185,
+      "familjUtanAlder": 0.647,
+      "utanOmrade": 0.019,
+      "sammanslagna": 189,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -396,7 +396,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 14
+      "tillfallen": 15
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -409,7 +409,7 @@
       "titlar": [
         "Berlin Alexanderplatz"
       ],
-      "tillfallen": 5
+      "tillfallen": 6
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -689,6 +689,31 @@
       ],
       "titlar": [
         "Jesus Christ Superstar – In Concert"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c"
+      ],
+      "titlar": [
+        "HippHipp Live!"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "HippHipp Live!"
       ]
     },
     {
@@ -1778,6 +1803,19 @@
         "Poste Restante"
       ],
       "poang": 0.5
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Hederosgruppen"
+      ],
+      "poang": 1
     },
     {
       "regel": "lika",
@@ -3312,6 +3350,20 @@
         "Peter Nylander - Konsert & Jamsession"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Hederosgruppen"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3354,21 +3406,21 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": false,
-      "varde": 5,
+      "varde": 7,
       "krav": "minst 10"
     },
     {
       "person": "Pensionär",
       "namn": "7 dagar: vardagar 10–16 med prat eller musik",
       "ok": false,
-      "varde": 0,
+      "varde": 1,
       "krav": "minst 10"
     },
     {
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 9,
+      "varde": 8,
       "krav": "minst 5"
     },
     {
@@ -3389,21 +3441,21 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1.1 %",
+      "varde": "1 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.3 %",
+      "varde": "2.2 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.7 %",
+      "varde": "4.8 %",
       "krav": "under 5 %"
     }
   ]
