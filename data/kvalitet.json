@@ -1,13 +1,13 @@
 {
-  "matt": "2026-12-25T11:32:05.761Z",
-  "idag": "2026-12-25",
+  "matt": "2026-12-26T10:59:50.975Z",
+  "idag": "2026-12-26",
   "totalt": {
-    "antal": 983,
+    "antal": 980,
     "utanKlockslag": 0.048,
-    "ovrigt": 0.01,
+    "ovrigt": 0.009,
     "familjUtanAlder": 0.077,
-    "utanOmrade": 0.022,
-    "sammanslagna": 309,
+    "utanOmrade": 0.021,
+    "sammanslagna": 312,
     "pagar14": 14,
     "borttagnaKurser": 9,
     "aiEvenemang": 44,
@@ -16,8 +16,8 @@
       "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
-      "festival": 25,
-      "lika": 150,
+      "festival": 27,
+      "lika": 151,
       "innehaller": 39
     }
   },
@@ -102,12 +102,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 74,
+      "antal": 75,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 135,
+      "sammanslagna": 138,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -167,7 +167,7 @@
     },
     "o": {
       "namn": "Billetto",
-      "antal": 1,
+      "antal": 0,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -185,7 +185,7 @@
       "ovrigt": 0.036,
       "familjUtanAlder": 1,
       "utanOmrade": 0.031,
-      "sammanslagna": 221,
+      "sammanslagna": 223,
       "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -193,12 +193,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 206,
+      "antal": 204,
       "utanKlockslag": 0,
-      "ovrigt": 0.005,
+      "ovrigt": 0,
       "familjUtanAlder": 0.647,
-      "utanOmrade": 0.019,
-      "sammanslagna": 189,
+      "utanOmrade": 0.015,
+      "sammanslagna": 192,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 44,
@@ -710,6 +710,35 @@
       "kallor": [
         "d",
         "c",
+        "c"
+      ],
+      "titlar": [
+        "HippHipp Live!"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "HippHipp Live!"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-04-24",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "t",
         "t"
       ],
       "titlar": [
@@ -3364,6 +3393,19 @@
         "Hederosgruppen"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-25",
+      "plats": "ukk",
+      "kallor": [
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Mansplaining med Solala"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3406,7 +3448,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": false,
-      "varde": 7,
+      "varde": 4,
       "krav": "minst 10"
     },
     {
@@ -3441,14 +3483,14 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "1 %",
+      "varde": "0.9 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.2 %",
+      "varde": "2.1 %",
       "krav": "under 2 %"
     },
     {
