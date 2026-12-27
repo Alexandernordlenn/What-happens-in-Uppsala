@@ -1,23 +1,24 @@
 {
-  "matt": "2026-12-26T10:59:50.975Z",
-  "idag": "2026-12-26",
+  "matt": "2026-12-27T11:11:19.128Z",
+  "idag": "2026-12-27",
   "totalt": {
-    "antal": 980,
-    "utanKlockslag": 0.048,
+    "antal": 977,
+    "utanKlockslag": 0.047,
     "ovrigt": 0.009,
-    "familjUtanAlder": 0.077,
-    "utanOmrade": 0.021,
-    "sammanslagna": 312,
+    "familjUtanAlder": 0.078,
+    "utanOmrade": 0.023,
+    "sammanslagna": 310,
     "pagar14": 14,
     "borttagnaKurser": 9,
-    "aiEvenemang": 44,
+    "aiEvenemang": 45,
     "misstanktaDubbletter": 5,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 27,
-      "lika": 151,
+      "lika": 150,
       "innehaller": 39
     }
   },
@@ -32,25 +33,25 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 116,
+      "antal": 115,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 93,
+      "sammanslagna": 92,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 154,
+      "antal": 156,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -58,12 +59,12 @@
       "sammanslagna": 19,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 2
     },
     "u": {
       "namn": "Kubik",
-      "antal": 331,
+      "antal": 329,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
@@ -71,7 +72,7 @@
       "sammanslagna": 20,
       "pagar14": 1,
       "borttagnaKurser": 4,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 4
     },
     "r": {
@@ -84,20 +85,20 @@
       "sammanslagna": 27,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 60,
-      "utanKlockslag": 0.017,
+      "antal": 59,
+      "utanKlockslag": 0.018,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 56,
+      "sammanslagna": 55,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 1
     },
     "c": {
@@ -110,7 +111,7 @@
       "sammanslagna": 138,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "e": {
@@ -123,12 +124,12 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 24,
+      "antal": 22,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -136,7 +137,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -149,7 +150,7 @@
       "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "f": {
@@ -162,12 +163,12 @@
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "o": {
       "namn": "Billetto",
-      "antal": 0,
+      "antal": 1,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -175,20 +176,20 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 194,
-      "utanKlockslag": 0.065,
+      "antal": 192,
+      "utanKlockslag": 0.06,
       "ovrigt": 0.036,
       "familjUtanAlder": 1,
       "utanOmrade": 0.031,
-      "sammanslagna": 223,
+      "sammanslagna": 222,
       "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 0
     },
     "t": {
@@ -197,11 +198,11 @@
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0.647,
-      "utanOmrade": 0.015,
-      "sammanslagna": 192,
+      "utanOmrade": 0.02,
+      "sammanslagna": 191,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 44,
+      "aiEvenemang": 45,
       "misstanktaDubbletter": 1
     }
   },
@@ -356,7 +357,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 18
+      "tillfallen": 17
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -1843,19 +1844,6 @@
       ],
       "titlar": [
         "Hederosgruppen"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2026-12-26",
-      "plats": "katalin",
-      "kallor": [
-        "l",
-        "t"
-      ],
-      "titlar": [
-        "Björnarna, Perkele, Coca Carola & Digging Graves"
       ],
       "poang": 1
     },
@@ -3427,7 +3415,7 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "2 av 2",
+      "varde": "1 av 1",
       "krav": "alla"
     },
     {
@@ -3462,7 +3450,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 8,
+      "varde": 9,
       "krav": "minst 5"
     },
     {
@@ -3490,14 +3478,14 @@
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.1 %",
+      "varde": "2.3 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.8 %",
+      "varde": "4.7 %",
       "krav": "under 5 %"
     }
   ]
