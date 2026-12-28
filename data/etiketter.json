@@ -1503,6 +1503,12 @@
    "modell": "claude-haiku-4-5-20251001",
    "promptversion": 1,
    "kategori": "natt"
+  },
+  "du-megaloppis-pa-fyrishov-nov": {
+   "hash": "941b3711aa8f",
+   "modell": "claude-haiku-4-5-20251001",
+   "promptversion": 1,
+   "kategori": "ovrigt"
   }
  },
  "promptversion": 1

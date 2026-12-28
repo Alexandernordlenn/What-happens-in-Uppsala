@@ -1,16 +1,16 @@
 {
-  "matt": "2026-12-27T11:11:19.128Z",
-  "idag": "2026-12-27",
+  "matt": "2026-12-28T13:05:17.865Z",
+  "idag": "2026-12-28",
   "totalt": {
-    "antal": 977,
+    "antal": 978,
     "utanKlockslag": 0.047,
     "ovrigt": 0.009,
-    "familjUtanAlder": 0.078,
-    "utanOmrade": 0.023,
-    "sammanslagna": 310,
+    "familjUtanAlder": 0.077,
+    "utanOmrade": 0.022,
+    "sammanslagna": 314,
     "pagar14": 14,
     "borttagnaKurser": 9,
-    "aiEvenemang": 45,
+    "aiEvenemang": 46,
     "misstanktaDubbletter": 5,
     "aiTackning": 1,
     "sammanslagningarPerRegel": {
@@ -19,7 +19,7 @@
       "speltid-mot-tillfallen": 8,
       "festival": 27,
       "lika": 150,
-      "innehaller": 39
+      "innehaller": 40
     }
   },
   "perKalla": {
@@ -33,25 +33,25 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 115,
+      "antal": 118,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 92,
+      "sammanslagna": 95,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 156,
+      "antal": 157,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -59,7 +59,7 @@
       "sammanslagna": 19,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 2
     },
     "u": {
@@ -72,7 +72,7 @@
       "sammanslagna": 20,
       "pagar14": 1,
       "borttagnaKurser": 4,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 4
     },
     "r": {
@@ -85,20 +85,20 @@
       "sammanslagna": 27,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "l": {
       "namn": "Katalin",
-      "antal": 59,
-      "utanKlockslag": 0.018,
+      "antal": 60,
+      "utanKlockslag": 0.017,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 55,
+      "sammanslagna": 56,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 1
     },
     "c": {
@@ -111,12 +111,12 @@
       "sammanslagna": 138,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 12,
+      "antal": 11,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -124,12 +124,12 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 22,
+      "antal": 20,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -137,7 +137,7 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 5,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "n": {
@@ -150,20 +150,20 @@
       "sammanslagna": 3,
       "pagar14": 1,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 38,
+      "antal": 37,
       "utanKlockslag": 0,
-      "ovrigt": 0.105,
+      "ovrigt": 0.108,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 3,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "o": {
@@ -176,33 +176,33 @@
       "sammanslagna": 0,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 192,
-      "utanKlockslag": 0.06,
+      "antal": 195,
+      "utanKlockslag": 0.059,
       "ovrigt": 0.036,
       "familjUtanAlder": 1,
       "utanOmrade": 0.031,
-      "sammanslagna": 222,
+      "sammanslagna": 225,
       "pagar14": 13,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "t": {
       "namn": "Tickster",
-      "antal": 204,
+      "antal": 205,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0.647,
       "utanOmrade": 0.02,
-      "sammanslagna": 191,
+      "sammanslagna": 192,
       "pagar14": 0,
       "borttagnaKurser": 0,
-      "aiEvenemang": 45,
+      "aiEvenemang": 46,
       "misstanktaDubbletter": 1
     }
   },
@@ -331,7 +331,7 @@
       "titlar": [
         "Bara två stjärnor"
       ],
-      "tillfallen": 1
+      "tillfallen": 2
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -384,7 +384,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 21
+      "tillfallen": 22
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -397,7 +397,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 15
+      "tillfallen": 16
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -1171,7 +1171,7 @@
       "poang": 1
     },
     {
-      "regel": "lika",
+      "regel": "innehaller",
       "dag": "2026-12-29",
       "plats": "biotopia",
       "kallor": [
@@ -1179,9 +1179,10 @@
         "n"
       ],
       "titlar": [
-        "Anpassad aktivitet: Våra stora rovdjur"
+        "Anpassad aktivitet: Våra stora rovdjur",
+        "INSTÄLLD! Anpassad aktivitet: Våra stora rovdjur"
       ],
-      "poang": 1
+      "poang": 0.83
     },
     {
       "regel": "innehaller",
@@ -3394,6 +3395,20 @@
         "Mansplaining med Solala"
       ],
       "poang": 1
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-27",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Sånger från Brottsregistret – Jazz möter brott",
+        "Sånger från Brottsregistret - Jazz möter brott"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3415,7 +3430,7 @@
       "person": "Lisa",
       "namn": "Familjeevenemang utan ålder (eller 0–99) syns under \"ålder ej angiven\"",
       "ok": true,
-      "varde": "1 av 1",
+      "varde": "4 av 4",
       "krav": "alla"
     },
     {
@@ -3478,7 +3493,7 @@
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.3 %",
+      "varde": "2.2 %",
       "krav": "under 2 %"
     },
     {
