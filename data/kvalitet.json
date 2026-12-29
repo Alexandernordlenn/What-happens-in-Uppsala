@@ -1,25 +1,24 @@
 {
-  "matt": "2026-12-28T13:05:17.865Z",
-  "idag": "2026-12-28",
+  "matt": "2026-12-29T12:31:27.051Z",
+  "idag": "2026-12-29",
   "totalt": {
-    "antal": 978,
-    "utanKlockslag": 0.047,
+    "antal": 980,
+    "utanKlockslag": 0.046,
     "ovrigt": 0.009,
-    "familjUtanAlder": 0.077,
-    "utanOmrade": 0.022,
-    "sammanslagna": 314,
+    "familjUtanAlder": 0.078,
+    "utanOmrade": 0.021,
+    "sammanslagna": 316,
     "pagar14": 14,
     "borttagnaKurser": 9,
     "aiEvenemang": 46,
     "misstanktaDubbletter": 5,
-    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
       "festival": 27,
       "lika": 150,
-      "innehaller": 40
+      "innehaller": 39
     }
   },
   "perKalla": {
@@ -38,12 +37,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 118,
+      "antal": 121,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 95,
+      "sammanslagna": 98,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -51,7 +50,7 @@
     },
     "b": {
       "namn": "Biblioteket",
-      "antal": 157,
+      "antal": 159,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -64,12 +63,12 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 329,
+      "antal": 328,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
       "utanOmrade": 0.021,
-      "sammanslagna": 20,
+      "sammanslagna": 19,
       "pagar14": 1,
       "borttagnaKurser": 4,
       "aiEvenemang": 46,
@@ -116,7 +115,7 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 11,
+      "antal": 10,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -129,7 +128,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 20,
+      "antal": 19,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -142,12 +141,12 @@
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 34,
-      "utanKlockslag": 0.871,
+      "antal": 33,
+      "utanKlockslag": 0.867,
       "ovrigt": 0,
-      "familjUtanAlder": 0.118,
-      "utanOmrade": 0.118,
-      "sammanslagna": 3,
+      "familjUtanAlder": 0.125,
+      "utanOmrade": 0.091,
+      "sammanslagna": 2,
       "pagar14": 1,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -181,12 +180,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 195,
-      "utanKlockslag": 0.059,
-      "ovrigt": 0.036,
+      "antal": 198,
+      "utanKlockslag": 0.058,
+      "ovrigt": 0.035,
       "familjUtanAlder": 1,
-      "utanOmrade": 0.031,
-      "sammanslagna": 225,
+      "utanOmrade": 0.03,
+      "sammanslagna": 228,
       "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -331,7 +330,7 @@
       "titlar": [
         "Bara två stjärnor"
       ],
-      "tillfallen": 2
+      "tillfallen": 3
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -371,7 +370,7 @@
         "Teater: Lotten von Kræmer",
         "Lotten von Kræmer"
       ],
-      "tillfallen": 23
+      "tillfallen": 24
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -384,7 +383,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 22
+      "tillfallen": 23
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -1169,20 +1168,6 @@
         "Poste Restante 18/4"
       ],
       "poang": 1
-    },
-    {
-      "regel": "innehaller",
-      "dag": "2026-12-29",
-      "plats": "biotopia",
-      "kallor": [
-        "u",
-        "n"
-      ],
-      "titlar": [
-        "Anpassad aktivitet: Våra stora rovdjur",
-        "INSTÄLLD! Anpassad aktivitet: Våra stora rovdjur"
-      ],
-      "poang": 0.83
     },
     {
       "regel": "innehaller",
@@ -3493,14 +3478,14 @@
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.2 %",
+      "varde": "2.1 %",
       "krav": "under 2 %"
     },
     {
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.7 %",
+      "varde": "4.6 %",
       "krav": "under 5 %"
     }
   ]
