@@ -1,30 +1,31 @@
 {
-  "matt": "2026-12-29T12:31:27.051Z",
-  "idag": "2026-12-29",
+  "matt": "2026-12-30T11:54:20.741Z",
+  "idag": "2026-12-30",
   "totalt": {
-    "antal": 980,
-    "utanKlockslag": 0.046,
+    "antal": 985,
+    "utanKlockslag": 0.047,
     "ovrigt": 0.009,
-    "familjUtanAlder": 0.078,
+    "familjUtanAlder": 0.071,
     "utanOmrade": 0.021,
-    "sammanslagna": 316,
+    "sammanslagna": 323,
     "pagar14": 14,
     "borttagnaKurser": 9,
     "aiEvenemang": 46,
     "misstanktaDubbletter": 5,
+    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "samma-kalla": 3,
       "speltid-mot-tillfallen": 8,
-      "festival": 27,
-      "lika": 150,
-      "innehaller": 39
+      "festival": 35,
+      "lika": 146,
+      "innehaller": 42
     }
   },
   "perKalla": {
     "i": {
       "namn": "Sport",
-      "antal": 23,
+      "antal": 22,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -63,7 +64,7 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 328,
+      "antal": 330,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
@@ -76,12 +77,12 @@
     },
     "r": {
       "namn": "Musik i Uppland",
-      "antal": 14,
+      "antal": 15,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 27,
+      "sammanslagna": 30,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -89,12 +90,12 @@
     },
     "l": {
       "namn": "Katalin",
-      "antal": 60,
+      "antal": 61,
       "utanKlockslag": 0.017,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 56,
+      "sammanslagna": 57,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -102,12 +103,12 @@
     },
     "c": {
       "namn": "UKK",
-      "antal": 75,
+      "antal": 73,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 138,
+      "sammanslagna": 144,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -115,7 +116,7 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 10,
+      "antal": 9,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -128,7 +129,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 19,
+      "antal": 18,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -141,11 +142,11 @@
     },
     "n": {
       "namn": "Biotopia",
-      "antal": 33,
-      "utanKlockslag": 0.867,
+      "antal": 34,
+      "utanKlockslag": 0.9,
       "ovrigt": 0,
-      "familjUtanAlder": 0.125,
-      "utanOmrade": 0.091,
+      "familjUtanAlder": 0.118,
+      "utanOmrade": 0.088,
       "sammanslagna": 2,
       "pagar14": 1,
       "borttagnaKurser": 0,
@@ -180,12 +181,12 @@
     },
     "d": {
       "namn": "Destination Uppsala",
-      "antal": 198,
+      "antal": 199,
       "utanKlockslag": 0.058,
       "ovrigt": 0.035,
       "familjUtanAlder": 1,
       "utanOmrade": 0.03,
-      "sammanslagna": 228,
+      "sammanslagna": 237,
       "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -193,12 +194,12 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 205,
+      "antal": 210,
       "utanKlockslag": 0,
       "ovrigt": 0,
-      "familjUtanAlder": 0.647,
-      "utanOmrade": 0.02,
-      "sammanslagna": 192,
+      "familjUtanAlder": 0.613,
+      "utanOmrade": 0.019,
+      "sammanslagna": 199,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -343,7 +344,7 @@
       "titlar": [
         "Studie i mänskligt beteende"
       ],
-      "tillfallen": 8
+      "tillfallen": 7
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -356,7 +357,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 17
+      "tillfallen": 16
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -383,7 +384,7 @@
       "titlar": [
         "Petra von Kants bittra tårar"
       ],
-      "tillfallen": 23
+      "tillfallen": 24
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -396,7 +397,7 @@
       "titlar": [
         "Little Big Things"
       ],
-      "tillfallen": 16
+      "tillfallen": 17
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -434,6 +435,130 @@
       ],
       "titlar": [
         "Jullovskurs i 2D-animation"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "c"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "c",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "c",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "c",
+        "t",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
+      ]
+    },
+    {
+      "regel": "festival",
+      "dag": "2027-01-23",
+      "plats": "ukk",
+      "kallor": [
+        "d",
+        "c",
+        "c",
+        "c",
+        "c",
+        "t",
+        "t",
+        "t",
+        "t"
+      ],
+      "titlar": [
+        "Djungelboken – The Musical"
       ]
     },
     {
@@ -1171,6 +1296,20 @@
     },
     {
       "regel": "innehaller",
+      "dag": "2027-04-29",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c"
+      ],
+      "titlar": [
+        "Valborg",
+        "Valborg – Uppsala Kammarorkester"
+      ],
+      "poang": 0.33
+    },
+    {
+      "regel": "innehaller",
       "dag": "2027-01-05",
       "plats": "ukk",
       "kallor": [
@@ -1183,19 +1322,6 @@
         "Trettondagsafton 2027 – Uppsala Kammarorkester"
       ],
       "poang": 0.33
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-23",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
-      ],
-      "poang": 1
     },
     {
       "regel": "innehaller",
@@ -1834,6 +1960,21 @@
       "poang": 1
     },
     {
+      "regel": "innehaller",
+      "dag": "2027-04-29",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "d"
+      ],
+      "titlar": [
+        "Valborg",
+        "Valborg – Uppsala Kammarorkester"
+      ],
+      "poang": 0.33
+    },
+    {
       "regel": "lika",
       "dag": "2027-01-05",
       "plats": "ukk",
@@ -1931,33 +2072,6 @@
     {
       "regel": "lika",
       "dag": "2027-01-23",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "d",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-23",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-23",
       "plats": "katalin",
       "kallor": [
         "l",
@@ -1965,19 +2079,6 @@
       ],
       "titlar": [
         "Rockgala – Till förmån för Barncancerfonden"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-24",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
       ],
       "poang": 1
     },
@@ -1994,19 +2095,6 @@
       "titlar": [
         "Poste Restante 24/1",
         "Poste Restante"
-      ],
-      "poang": 1
-    },
-    {
-      "regel": "lika",
-      "dag": "2027-01-24",
-      "plats": "ukk",
-      "kallor": [
-        "c",
-        "t"
-      ],
-      "titlar": [
-        "Djungelboken – The Musical"
       ],
       "poang": 1
     },
@@ -3394,6 +3482,35 @@
         "Sånger från Brottsregistret - Jazz möter brott"
       ],
       "poang": 1
+    },
+    {
+      "regel": "innehaller",
+      "dag": "2027-04-29",
+      "plats": "ukk",
+      "kallor": [
+        "r",
+        "c",
+        "d",
+        "t"
+      ],
+      "titlar": [
+        "Valborg",
+        "Valborg – Uppsala Kammarorkester"
+      ],
+      "poang": 0.33
+    },
+    {
+      "regel": "lika",
+      "dag": "2027-04-29",
+      "plats": "katalin",
+      "kallor": [
+        "l",
+        "t"
+      ],
+      "titlar": [
+        "Tomas Andersson Wij"
+      ],
+      "poang": 1
     }
   ],
   "personer": [
@@ -3450,7 +3567,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 9,
+      "varde": 10,
       "krav": "minst 5"
     },
     {
@@ -3485,7 +3602,7 @@
       "person": "Allmänt",
       "namn": "Endagsevenemang utan klockslag",
       "ok": true,
-      "varde": "4.6 %",
+      "varde": "4.7 %",
       "krav": "under 5 %"
     }
   ]

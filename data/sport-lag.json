@@ -1,6 +1,6 @@
 {
-  "uppdaterad": "2026-12-29T12:31:04.412Z",
-  "antalMatcherIUppsala": 23,
+  "uppdaterad": "2026-12-30T11:53:26.259Z",
+  "antalMatcherIUppsala": 22,
   "lag": [
     {
       "lag": "IK Sirius",
@@ -38,8 +38,8 @@
       "kon": "herr",
       "niva": 2,
       "liga": "HockeyAllsvenskan",
-      "antal": 9,
-      "hemmamatcher30": 5,
+      "antal": 8,
+      "hemmamatcher30": 4,
       "iSasong": true
     },
     {
