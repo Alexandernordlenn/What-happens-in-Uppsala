@@ -1,18 +1,17 @@
 {
-  "matt": "2026-12-30T11:54:20.741Z",
-  "idag": "2026-12-30",
+  "matt": "2026-12-31T12:19:44.317Z",
+  "idag": "2026-12-31",
   "totalt": {
-    "antal": 985,
+    "antal": 988,
     "utanKlockslag": 0.047,
-    "ovrigt": 0.009,
-    "familjUtanAlder": 0.071,
-    "utanOmrade": 0.021,
-    "sammanslagna": 323,
-    "pagar14": 14,
+    "ovrigt": 0.01,
+    "familjUtanAlder": 0.073,
+    "utanOmrade": 0.022,
+    "sammanslagna": 322,
+    "pagar14": 15,
     "borttagnaKurser": 9,
     "aiEvenemang": 46,
     "misstanktaDubbletter": 5,
-    "aiTackning": 1,
     "sammanslagningarPerRegel": {
       "langvariga": 1,
       "samma-kalla": 3,
@@ -38,12 +37,12 @@
     },
     "s": {
       "namn": "Stadsteatern",
-      "antal": 121,
+      "antal": 120,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
       "utanOmrade": 0,
-      "sammanslagna": 98,
+      "sammanslagna": 97,
       "pagar14": 0,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -116,7 +115,7 @@
     },
     "e": {
       "namn": "Missionskyrkan",
-      "antal": 9,
+      "antal": 8,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0,
@@ -129,7 +128,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 18,
+      "antal": 17,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -148,16 +147,16 @@
       "familjUtanAlder": 0.118,
       "utanOmrade": 0.088,
       "sammanslagna": 2,
-      "pagar14": 1,
+      "pagar14": 2,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
       "misstanktaDubbletter": 0
     },
     "f": {
       "namn": "Fyrishov",
-      "antal": 37,
+      "antal": 36,
       "utanKlockslag": 0,
-      "ovrigt": 0.108,
+      "ovrigt": 0.111,
       "familjUtanAlder": 0,
       "utanOmrade": 0,
       "sammanslagna": 3,
@@ -182,11 +181,11 @@
     "d": {
       "namn": "Destination Uppsala",
       "antal": 199,
-      "utanKlockslag": 0.058,
-      "ovrigt": 0.035,
+      "utanKlockslag": 0.064,
+      "ovrigt": 0.04,
       "familjUtanAlder": 1,
       "utanOmrade": 0.03,
-      "sammanslagna": 237,
+      "sammanslagna": 236,
       "pagar14": 13,
       "borttagnaKurser": 0,
       "aiEvenemang": 46,
@@ -194,11 +193,11 @@
     },
     "t": {
       "namn": "Tickster",
-      "antal": 210,
+      "antal": 216,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 0.613,
-      "utanOmrade": 0.019,
+      "utanOmrade": 0.023,
       "sammanslagna": 199,
       "pagar14": 0,
       "borttagnaKurser": 0,
@@ -357,7 +356,7 @@
       "titlar": [
         "Förnuft och känsla"
       ],
-      "tillfallen": 16
+      "tillfallen": 15
     },
     {
       "regel": "speltid-mot-tillfallen",
@@ -3539,7 +3538,7 @@
       "person": "Lisa",
       "namn": "Konst & museum, raden \"Pågår\": andel utställningar",
       "ok": true,
-      "varde": "100 % (11 av 11)",
+      "varde": "100 % (12 av 12)",
       "krav": "minst 80 %"
     },
     {
@@ -3567,7 +3566,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 10,
+      "varde": 11,
       "krav": "minst 5"
     },
     {
@@ -3588,14 +3587,14 @@
       "person": "Allmänt",
       "namn": "Andel i kategorin övrigt",
       "ok": true,
-      "varde": "0.9 %",
+      "varde": "1 %",
       "krav": "under 10 %"
     },
     {
       "person": "Allmänt",
       "namn": "Andel utan område",
       "ok": false,
-      "varde": "2.1 %",
+      "varde": "2.2 %",
       "krav": "under 2 %"
     },
     {
