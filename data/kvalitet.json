@@ -1,11 +1,11 @@
 {
-  "matt": "2027-01-01T12:48:30.106Z",
-  "idag": "2027-01-01",
+  "matt": "2027-01-02T11:29:28.264Z",
+  "idag": "2027-01-02",
   "totalt": {
-    "antal": 982,
+    "antal": 979,
     "utanKlockslag": 0.048,
     "ovrigt": 0.01,
-    "familjUtanAlder": 0.073,
+    "familjUtanAlder": 0.074,
     "utanOmrade": 0.021,
     "sammanslagna": 323,
     "pagar14": 15,
@@ -63,7 +63,7 @@
     },
     "u": {
       "namn": "Kubik",
-      "antal": 328,
+      "antal": 326,
       "utanKlockslag": 0.016,
       "ovrigt": 0,
       "familjUtanAlder": 0.003,
@@ -128,7 +128,7 @@
     },
     "j": {
       "namn": "Bror Hjorths Hus",
-      "antal": 16,
+      "antal": 15,
       "utanKlockslag": 0,
       "ovrigt": 0,
       "familjUtanAlder": 1,
@@ -3565,7 +3565,7 @@
       "person": "Student",
       "namn": "7 dagar: kvällar med musik eller natt",
       "ok": false,
-      "varde": 1,
+      "varde": 2,
       "krav": "minst 10"
     },
     {
@@ -3579,7 +3579,7 @@
       "person": "Tonåring",
       "namn": "7 dagar: evenemang för 13–15 år",
       "ok": true,
-      "varde": 16,
+      "varde": 18,
       "krav": "minst 5"
     },
     {
